@@ -2,6 +2,16 @@
    SECTIONS.JS — Tương tác trang 01-06: Timeline, Đếm số, Carousel & Popup
    ========================================================================== */
 (function () {
+  /* 0. CHUYỂN TAB VIDEO CHỦ TỊCH MISA ↔ MINI-DASHBOARD FUJI (#bia) */
+  const hmTabs = Array.from(document.querySelectorAll('.hm-tab'));
+  const hmPanes = Array.from(document.querySelectorAll('.hm-pane'));
+  hmTabs.forEach((btn, idx) => {
+    btn.addEventListener('click', () => {
+      hmTabs.forEach((b, k) => b.classList.toggle('on', k === idx));
+      hmPanes.forEach((p, k) => p.classList.toggle('on', k === idx));
+    });
+  });
+
   /* 1. TIMELINE 30+ NĂM MISA (#misa-30-nam) — Tự chạy vòng lặp, bấm để dừng xem */
   const tlBtns = Array.from(document.querySelectorAll('.tl-btn'));
   const tlPanes = Array.from(document.querySelectorAll('.tl-pane'));
@@ -20,6 +30,20 @@
         }
       });
       tlPanes.forEach((p, k) => p.classList.toggle('on', k === tlIdx));
+      const activePane = tlPanes[tlIdx];
+      const tlPhoto = document.getElementById('tlPhoto');
+      const tlCap = document.getElementById('tlCap');
+      if (tlPhoto && activePane?.dataset.img) {
+        tlPhoto.classList.add('fade');
+        setTimeout(() => {
+          tlPhoto.src = activePane.dataset.img;
+          tlPhoto.alt = activePane.dataset.cap || 'Cột mốc MISA';
+          tlPhoto.classList.remove('fade');
+        }, 120);
+      }
+      if (tlCap && activePane?.dataset.cap) {
+        tlCap.textContent = activePane.dataset.cap;
+      }
       clearTimeout(tlTimer);
       tlTimer = setTimeout(() => {
         if (secTen && secTen.classList.contains('live')) showTl(tlIdx + 1, 5000);

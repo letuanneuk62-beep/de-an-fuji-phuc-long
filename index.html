@@ -160,44 +160,73 @@
             </div>
           </div>
 
-          <!-- Mini-Dashboard mô phỏng trực tiếp FUJI Phúc Long ngay giây thứ 2 -->
-          <div class="fuji-dash rv" aria-label="Mô phỏng Dashboard điều hành 9 khu dự án FUJI Phúc Long">
-            <div class="fd-bar">
-              <div class="fd-title">
-                <span class="fd-dots"><i></i><i></i><i></i></span>
-                <span>AMIS Điều hành · FUJI Phúc Long</span>
-              </div>
-              <span class="fd-live"><i></i> Realtime</span>
+          <!-- Cột phải Bìa: Video Chủ tịch HĐQT MISA (Mặc định) & Chuyển nhanh Mini-Dashboard FUJI -->
+          <div class="hero-media rv">
+            <div class="hm-tabs" role="tablist">
+              <button class="hm-tab on" type="button" data-hm="0">▶ Thông điệp Chủ tịch MISA</button>
+              <button class="hm-tab" type="button" data-hm="1">📊 Dashboard 9 dự án FUJI</button>
             </div>
 
-            <div class="fd-metrics">
-              <div class="fd-m"><b>09</b><span>Khu dự án</span></div>
-              <div class="fd-m warn"><b>12</b><span>Tờ trình chờ duyệt</span></div>
-              <div class="fd-m info"><b>04</b><span>Công văn đến mới</span></div>
-            </div>
-
-            <div class="fd-list">
-              <div class="fd-row">
-                <div class="fd-rtop"><strong>KCN Việt Hàn (Bắc Giang)</strong><span class="fd-st ok">78% · Đúng tiến độ</span></div>
-                <div class="fd-prog"><span style="width:78%"></span></div>
-              </div>
-              <div class="fd-row">
-                <div class="fd-rtop"><strong>CCN Tăng Tiến</strong><span class="fd-st wait">64% · Chờ duyệt GPMB</span></div>
-                <div class="fd-prog gold"><span style="width:64%"></span></div>
-              </div>
-              <div class="fd-row">
-                <div class="fd-rtop"><strong>NOXH Nội Hoàng</strong><span class="fd-st ok">52% · Đang thi công</span></div>
-                <div class="fd-prog"><span style="width:52%"></span></div>
-              </div>
-              <div class="fd-row">
-                <div class="fd-rtop"><strong>Dự án Luxshare &amp; 5 khu khác</strong><span class="fd-st ok">91% · Sắp nghiệm thu</span></div>
-                <div class="fd-prog"><span style="width:91%"></span></div>
+            <div class="hm-pane on" data-hm-pane="0">
+              <div class="chair-card">
+                <div class="chair-video">
+                  <iframe
+                    src="https://www.youtube.com/embed/zJTiLOfBoHE?si=zrCyXfBhL43P3JPY"
+                    title="Thông điệp từ Chủ tịch HĐQT Công ty Cổ phần MISA"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+                </div>
+                <div class="chair-foot">
+                  <div>
+                    <strong>Ông Lữ Thành Long · Chủ tịch HĐQT MISA</strong>
+                    <small>Tầm nhìn Chuyển đổi số &amp; Ứng dụng AI thực chất cho Doanh nghiệp Việt</small>
+                  </div>
+                  <span class="chair-badge">Chủ tịch MISA</span>
+                </div>
               </div>
             </div>
 
-            <div class="fd-foot">
-              <span>VP Hà Nội ↔ VP Bắc Ninh</span>
-              <span>60 nhân sự · 8 bộ phận</span>
+            <div class="hm-pane" data-hm-pane="1">
+              <div class="fuji-dash" aria-label="Mô phỏng Dashboard điều hành 9 khu dự án FUJI Phúc Long">
+                <div class="fd-bar">
+                  <div class="fd-title">
+                    <span class="fd-dots"><i></i><i></i><i></i></span>
+                    <span>AMIS Điều hành · FUJI Phúc Long</span>
+                  </div>
+                  <span class="fd-live"><i></i> Realtime</span>
+                </div>
+
+                <div class="fd-metrics">
+                  <div class="fd-m"><b>09</b><span>Khu dự án</span></div>
+                  <div class="fd-m warn"><b>12</b><span>Tờ trình chờ duyệt</span></div>
+                  <div class="fd-m info"><b>04</b><span>Công văn đến mới</span></div>
+                </div>
+
+                <div class="fd-list">
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>KCN Việt Hàn (Bắc Giang)</strong><span class="fd-st ok">78% · Đúng tiến độ</span></div>
+                    <div class="fd-prog"><span style="width:78%"></span></div>
+                  </div>
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>CCN Tăng Tiến</strong><span class="fd-st wait">64% · Chờ duyệt GPMB</span></div>
+                    <div class="fd-prog gold"><span style="width:64%"></span></div>
+                  </div>
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>NOXH Nội Hoàng</strong><span class="fd-st ok">52% · Đang thi công</span></div>
+                    <div class="fd-prog"><span style="width:52%"></span></div>
+                  </div>
+                  <div class="fd-row">
+                    <div class="fd-rtop"><strong>Dự án Luxshare &amp; 5 khu khác</strong><span class="fd-st ok">91% · Sắp nghiệm thu</span></div>
+                    <div class="fd-prog"><span style="width:91%"></span></div>
+                  </div>
+                </div>
+
+                <div class="fd-foot">
+                  <span>VP Hà Nội ↔ VP Bắc Ninh</span>
+                  <span>60 nhân sự · 8 bộ phận</span>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -312,67 +341,86 @@
       </div>
     </section>
 
-    <!-- 04 · HÀNH TRÌNH 30+ NĂM MISA (TIMELINE SÚC TÍCH + BENTO SỐ LIỆU) -->
+    <!-- 04 · HÀNH TRÌNH 30+ NĂM MISA (3 TẦNG FULL-WIDTH KEYNOTE) -->
     <section id="misa-30-nam" class="board dark" data-ch="c2">
       <div class="wrap">
         <p class="eyebrow rv"><span class="eb-n">04</span><span>Phần 01 · Về MISA AMIS</span><span class="eb-sep">›</span><span>Hành trình 30+ năm</span></p>
         <h2 class="rv">Hơn 30 năm MISA: từ kế toán chuẩn mực tới <span class="g">nền tảng AI hợp nhất</span></h2>
-        <p class="lead rv">Bấm vào từng mốc năm để xem năng lực tích lũy của doanh nghiệp công nghệ Make in Vietnam.</p>
 
-        <div class="ten-layout rv">
-          <div>
-            <div class="tl-tabs" role="tablist">
-              <button class="tl-btn on" type="button"><b>1994</b><small>Khởi nguồn</small></button>
-              <button class="tl-btn" type="button"><b>2000s</b><small>Dẫn đầu</small></button>
-              <button class="tl-btn" type="button"><b>2012</b><small>Cloud</small></button>
-              <button class="tl-btn" type="button"><b>2020</b><small>AMIS</small></button>
-              <button class="tl-btn" type="button"><b>2024–26</b><small>AI AVA</small></button>
+        <!-- Tầng 1: 4 Thẻ KPI kính mờ cỡ đại -->
+        <div class="misa-kpis rv">
+          <div class="mk-card"><b data-count="30" data-suffix="+ năm">30+ năm</b><span>Tiên phong công nghệ Make in Vietnam</span></div>
+          <div class="mk-card"><b data-count="350" data-suffix="K+">350K+</b><span>Doanh nghiệp, tổ chức &amp; hộ KD tin dùng</span></div>
+          <div class="mk-card"><b data-count="40" data-suffix="+ app">40+ app</b><span>Hợp nhất Tài chính · HRM · CRM · VP số</span></div>
+          <div class="mk-card gold"><b data-count="22" data-suffix=" QG">22 QG</b><span>Hiện diện toàn cầu · Thương hiệu Quốc gia</span></div>
+        </div>
+
+        <!-- Tầng 2: 3 Kỷ nguyên + Trục Timeline ngang toàn màn hình -->
+        <div class="tl-eras rv">
+          <div class="tl-era"><strong>01 · System of Record (1994–2011)</strong><small>Chuẩn mực Kế toán &amp; Dữ liệu lõi</small></div>
+          <div class="tl-era"><strong>02 · System of Collaboration (2012–2023)</strong><small>Cloud-First &amp; Hệ sinh thái 40+ app AMIS</small></div>
+          <div class="tl-era ai"><strong>03 · System of Intelligence (2024–26)</strong><small>Agentic AI · Trợ lý MISA AVA &amp; OneAI</small></div>
+        </div>
+
+        <div class="tl-rail-wrap rv">
+          <div class="tl-tabs" role="tablist">
+            <button class="tl-btn on" type="button"><span class="tl-node"></span><b>1994</b><small>Khởi nguồn</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2000s</b><small>Phủ 63 tỉnh</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2012</b><small>Cloud-First</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2020</b><small>MISA AMIS</small></button>
+            <button class="tl-btn" type="button"><span class="tl-node"></span><b>2024–26</b><small>AI AVA</small></button>
+          </div>
+        </div>
+
+        <div class="tl-stage-grid rv">
+          <div class="tl-stage">
+            <div class="tl-pane on" data-img="assets/images/milestones/m1-1994.jpg" data-cap="1994 · Chủ tịch HĐQT Lữ Thành Long · Tin cậy – Tiện ích – Tận tình">
+              <span class="tl-yr">1994 · Đặt nền móng</span>
+              <h3>Phần mềm tài chính – kế toán Make in Vietnam</h3>
+              <p>Khởi nghiệp với chuẩn mực kế toán Việt Nam và triết lý <em>“Tin cậy – Tiện ích – Tận tình”</em>, xây dựng nền tảng dữ liệu tài chính chuẩn xác cho doanh nghiệp Việt.</p>
+              <div class="tl-tags"><span>Make in Vietnam</span><span>Kế toán chuẩn mực</span></div>
             </div>
-
-            <div class="tl-stage">
-              <div class="tl-pane on">
-                <span class="tl-yr">1994 · Đặt nền móng</span>
-                <h3>Phần mềm tài chính – kế toán Make in Vietnam</h3>
-                <p>Khởi nghiệp với chuẩn mực kế toán Việt Nam và triết lý <em>"Tin cậy – Tiện ích – Tận tình"</em>.</p>
-                <div class="tl-tags"><span>Make in Vietnam</span><span>Kế toán chuẩn mực</span></div>
-              </div>
-              <div class="tl-pane">
-                <span class="tl-yr">2000s · Phủ sóng toàn quốc</span>
-                <h3>Dẫn đầu khối Doanh nghiệp &amp; Cơ quan Nhà nước</h3>
-                <p>Mở rộng văn phòng trên toàn quốc, đồng hành hàng chục nghìn doanh nghiệp và đơn vị HCSN tại 63 tỉnh thành.</p>
-                <div class="tl-tags"><span>MISA SME</span><span>63 tỉnh thành</span></div>
-              </div>
-              <div class="tl-pane">
-                <span class="tl-yr">2012 · Tiên phong Cloud</span>
-                <h3>Điều hành doanh nghiệp mọi lúc trên đám mây</h3>
-                <p>Chuyển dịch kiến trúc Cloud-First &amp; Mobile, cho phép lãnh đạo duyệt việc và xem báo cáo tức thì trên điện thoại.</p>
-                <div class="tl-tags"><span>Cloud-First</span><span>Mobile điều hành</span></div>
-              </div>
-              <div class="tl-pane">
-                <span class="tl-yr">2020 · Hệ sinh thái MISA AMIS</span>
-                <h3>4 trụ cột quản trị trên 1 trục dữ liệu duy nhất</h3>
-                <p>Hợp nhất Kế toán, CRM, Nhân sự (HRM) và Văn phòng số (Công việc, Quy trình, Văn thư, WeSign) — đạt Thương hiệu Quốc gia.</p>
-                <div class="tl-tags"><span>40+ Ứng dụng</span><span>Thương hiệu Quốc gia</span></div>
-              </div>
-              <div class="tl-pane">
-                <span class="tl-yr">2024–2026 · Kỷ nguyên Agentic AI</span>
-                <h3>Tích hợp Trợ lý AI MISA AVA &amp; OneAI</h3>
-                <p>AI đọc thẳng dữ liệu vận hành giúp CEO tra cứu tiến độ dự án, nhắc việc tự động và tổng hợp báo cáo trong vài giây.</p>
-                <div class="tl-tags"><span>MISA AVA</span><span>AMIS OneAI</span><span>Agentic Enterprise</span></div>
-              </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m2-2000s.png" data-cap="2000s · Hội nghị Lãnh đạo MISA · Phụng sự xã hội">
+              <span class="tl-yr">2000s · Phủ sóng toàn quốc</span>
+              <h3>Dẫn đầu khối Doanh nghiệp &amp; Cơ quan Nhà nước</h3>
+              <p>Mở rộng văn phòng trên toàn quốc, đồng hành hàng chục nghìn doanh nghiệp và đơn vị HCSN tại 63 tỉnh thành — nền móng hiểu sâu quy chuẩn hành chính Việt Nam.</p>
+              <div class="tl-tags"><span>MISA SME</span><span>63 tỉnh thành</span></div>
+            </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m3-2012.jpg" data-cap="2012 · Lan tỏa đào tạo &amp; chuẩn hóa kế toán toàn quốc">
+              <span class="tl-yr">2012 · Tiên phong Cloud</span>
+              <h3>Điều hành doanh nghiệp mọi lúc trên đám mây</h3>
+              <p>Chuyển dịch kiến trúc Cloud-First &amp; Mobile, cho phép Ban lãnh đạo duyệt việc, ký số và theo dõi báo cáo tức thì ngay trên điện thoại khi đi công tác.</p>
+              <div class="tl-tags"><span>Cloud-First</span><span>Mobile điều hành</span></div>
+            </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m4-2020.jpg" data-cap="2020–2023 · Giải thưởng Đổi mới Sáng tạo Việt Nam (NIC)">
+              <span class="tl-yr">2020 · Hệ sinh thái MISA AMIS</span>
+              <h3>4 trụ cột quản trị trên 1 trục dữ liệu duy nhất</h3>
+              <p>Hợp nhất Kế toán, CRM, Nhân sự (HRM) và Văn phòng số (Công việc, Quy trình, Văn thư, WeSign) — đạt Thương hiệu Quốc gia Việt Nam.</p>
+              <div class="tl-tags"><span>40+ Ứng dụng</span><span>Thương hiệu Quốc gia</span></div>
+            </div>
+            <div class="tl-pane" data-img="assets/images/milestones/m5-2026-ai.webp" data-cap="2024–2026 · Kỷ nguyên Agentic AI (MISA AVA)">
+              <span class="tl-yr">2024–2026 · Kỷ nguyên Agentic AI</span>
+              <h3>Tích hợp Trợ lý AI MISA AVA &amp; OneAI</h3>
+              <p>AI đọc thẳng dữ liệu vận hành sạch giúp CEO tra cứu tiến độ 9 dự án, tóm tắt công văn, nhắc việc tự động và tổng hợp báo cáo trong vài giây.</p>
+              <div class="tl-tags"><span>MISA AVA</span><span>AMIS OneAI</span><span>Agentic Enterprise</span></div>
             </div>
           </div>
 
-          <div class="ten-side">
-            <div class="eco-card">
-              <img src="assets/images/misa-ecosystem.webp" alt="Hệ sinh thái giải pháp dành cho Doanh nghiệp MISA">
-            </div>
-            <div class="eco-stats">
-              <div class="stat-box"><b data-count="30" data-suffix="+ năm">30+ năm</b><span>Kinh nghiệm phát triển</span></div>
-              <div class="stat-box"><b data-count="350" data-suffix="K+">350K+</b><span>DN &amp; Hộ KD tin dùng</span></div>
-              <div class="stat-box"><b data-count="22" data-suffix=" QG">22 QG</b><span>Hiện diện toàn cầu</span></div>
-              <div class="stat-box"><b data-count="40" data-suffix="+ app">40+ app</b><span>Hợp nhất trên AMIS</span></div>
-            </div>
+          <div class="eco-card">
+            <img id="tlPhoto" src="assets/images/milestones/m1-1994.jpg" alt="Cột mốc phát triển MISA 30+ năm">
+            <span class="eco-cap" id="tlCap">1994 · Chủ tịch HĐQT Lữ Thành Long · Tin cậy – Tiện ích – Tận tình</span>
+          </div>
+        </div>
+
+        <!-- Tầng 3: Dải bảo chứng 5 chứng chỉ quốc tế & quốc gia -->
+        <div class="misa-certs-strip rv">
+          <span>Bảo chứng chuẩn quốc tế &amp; quốc gia</span>
+          <div class="certs-logos">
+            <img src="assets/logos/certs/iso-27001.png" alt="ISO/IEC 27001">
+            <img src="assets/logos/certs/iso-27017.png" alt="ISO/IEC 27017">
+            <img src="assets/logos/certs/cmmi.png" alt="CMMI Level 3">
+            <img src="assets/logos/certs/csa.png" alt="CSA STAR">
+            <img src="assets/logos/certs/thqg.webp" alt="Thương hiệu Quốc gia Việt Nam">
           </div>
         </div>
       </div>
