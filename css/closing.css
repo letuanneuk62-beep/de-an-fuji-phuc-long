@@ -1,0 +1,712 @@
+/* ==========================================================================
+   CLOSING.CSS — Style Bước 5: Trang 13 → Trang 19 (Hybrid UX/UI)
+   ========================================================================== */
+
+/* ---------- TRANG 13: TRỢ LÝ AI MISA AVA (LINEAR DARK + TYPING EFFECT) ---------- */
+.ai-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.ai-tab {
+  padding: 9px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line-dark);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--ink-dark-2);
+  font: 600 12.5px var(--f-head);
+  transition: background 0.22s, border-color 0.22s, color 0.22s;
+}
+.ai-tab:hover { background: rgba(108, 192, 255, 0.14); color: #fff; }
+.ai-tab.on {
+  background: var(--misa-blue);
+  border-color: var(--sky);
+  color: #fff;
+  box-shadow: 0 8px 22px rgba(0, 102, 204, 0.35);
+}
+
+.ai-prompt-bar {
+  padding: 13px 16px;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 179, 232, 0.24);
+  margin-bottom: 14px;
+  font-size: 13.5px;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ai-prompt-bar b {
+  flex: none;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(246, 196, 84, 0.2);
+  color: var(--gold);
+  font: 700 11px var(--f-head);
+}
+
+.ai-compare {
+  display: grid;
+  grid-template-columns: 0.78fr 1.22fr;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.ai-panel {
+  border-radius: 16px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ai-panel.before {
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px dashed rgba(248, 113, 113, 0.38);
+}
+.ai-panel.after {
+  background: linear-gradient(155deg, rgba(16, 36, 78, 0.92), rgba(10, 24, 54, 0.96));
+  border: 1.5px solid rgba(108, 192, 255, 0.5);
+  box-shadow: 0 18px 46px rgba(0, 102, 204, 0.24);
+}
+.ai-panel-h {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(148, 179, 232, 0.16);
+}
+.ai-ava-id {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ai-ava-id img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1.5px solid var(--sky);
+  background: #0b1834;
+}
+.ai-panel-h strong { font: 700 13.5px var(--f-head); color: #fff; display: block; }
+.ai-panel-h small { font-size: 11.5px; color: var(--ink-dark-3); }
+.ai-tag-bad {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(239, 68, 68, 0.18);
+  color: #fca5a5;
+  font: 700 10.5px var(--f-head);
+}
+.ai-tag-ok {
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(34, 197, 94, 0.18);
+  color: #86efac;
+  font: 700 10.5px var(--f-head);
+}
+
+.ai-before-body {
+  font-size: 13px;
+  color: #94a3b8;
+  line-height: 1.6;
+}
+.ai-after-body {
+  font-size: 13.2px;
+  color: #f1f5f9;
+  line-height: 1.62;
+  min-height: 180px;
+}
+.ai-after-body strong { color: #fff; }
+.ai-after-body em { color: var(--sky); font-style: normal; font-weight: 600; }
+.ai-cursor {
+  display: inline-block;
+  width: 7px;
+  height: 14px;
+  background: var(--gold);
+  vertical-align: middle;
+  margin-left: 3px;
+  animation: blinkCur 0.75s steps(2) infinite;
+}
+@keyframes blinkCur { 50% { opacity: 0; } }
+
+.ai-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+}
+.ai-pillar {
+  background: var(--bg-dark-card);
+  border: 1px solid var(--line-dark);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+.ai-pillar h3 { font: 700 15px var(--f-head); margin: 0 0 6px; color: var(--sky); }
+.ai-pillar p { margin: 0; font-size: 13px; color: var(--ink-dark-2); line-height: 1.5; }
+
+/* ---------- TRANG 14 & 17: BẢNG CHUẨN McKINSEY EDITORIAL ---------- */
+.exec-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 16px;
+  border: 1px solid var(--line-light);
+  background: #fff;
+  box-shadow: var(--shadow-sm);
+}
+.exec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+  min-width: 680px;
+}
+.exec-table thead th {
+  text-align: left;
+  padding: 13px 16px;
+  background: #0f2147;
+  color: #fff;
+  font: 700 12.5px var(--f-head);
+  letter-spacing: 0.02em;
+}
+.exec-table thead th.misa-col { background: var(--misa-blue); }
+.exec-table thead th.num, .exec-table td.num { text-align: right; }
+.exec-table thead th.ctr, .exec-table td.ctr { text-align: center; }
+.exec-table tbody td {
+  padding: 13px 16px;
+  border-bottom: 1px solid #e6edf7;
+  color: var(--ink-light-2);
+  vertical-align: top;
+  line-height: 1.52;
+}
+.exec-table tbody tr:last-child td { border-bottom: 0; }
+.exec-table tbody tr:hover td { background: #f8fbff; }
+.exec-table tbody tr.hi td {
+  background: #eff6ff;
+  color: var(--ink-light);
+}
+.tag-sol {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #e3eeff;
+  color: var(--misa-blue);
+  font: 700 11px var(--f-head);
+  margin-bottom: 4px;
+}
+.tag-g2 {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #475569;
+  font: 700 11px var(--f-head);
+}
+
+/* ---------- TRANG 15: CAROUSEL 05 BƯỚC TRIỂN KHAI 30 NGÀY ---------- */
+.rm-controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.rm-steps-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.rm-pill {
+  padding: 7px 13px;
+  border-radius: 999px;
+  border: 1px solid var(--line-light);
+  background: #fff;
+  color: var(--ink-light-2);
+  font: 600 12px var(--f-head);
+  transition: all 0.22s;
+}
+.rm-pill.on {
+  background: var(--misa-blue);
+  border-color: var(--misa-blue);
+  color: #fff;
+  box-shadow: 0 6px 16px rgba(0, 102, 204, 0.25);
+}
+.rm-arrows { display: flex; gap: 6px; }
+.rm-arr {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line-light);
+  background: #fff;
+  color: var(--ink-light);
+  font-size: 16px;
+  display: grid;
+  place-items: center;
+}
+.rm-arr:hover { background: #e8f1ff; border-color: var(--misa-blue); color: var(--misa-blue); }
+
+.rm-track {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  align-items: stretch;
+}
+.rm-card {
+  background: #fff;
+  border: 1px solid var(--line-light);
+  border-radius: 16px;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  opacity: 0.72;
+  transform: scale(0.97);
+  transition: transform 0.3s var(--ease), opacity 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+.rm-card:hover { opacity: 0.95; }
+.rm-card.on {
+  opacity: 1;
+  transform: scale(1.03);
+  border-color: var(--misa-blue);
+  box-shadow: 0 18px 40px rgba(0, 102, 204, 0.16);
+  z-index: 2;
+}
+.rm-wk {
+  font: 700 11px var(--f-head);
+  color: var(--misa-blue);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.rm-card h3 { font: 700 15.5px var(--f-head); margin: 0; color: var(--ink-light); line-height: 1.35; }
+.rm-card p { margin: 0; font-size: 12.8px; color: var(--ink-light-2); line-height: 1.5; flex: 1; }
+.rm-out {
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line-light);
+  font: 600 11.5px var(--f-head);
+  color: var(--green);
+}
+
+.rm-prog-bar {
+  margin-top: 18px;
+  height: 5px;
+  border-radius: 999px;
+  background: #dbe5f4;
+  overflow: hidden;
+}
+.rm-prog-fill {
+  height: 100%;
+  width: 20%;
+  background: var(--grad-blue);
+  border-radius: 999px;
+  transition: width 0.35s var(--ease);
+}
+
+/* ---------- TRANG 16: BAN TRIỂN KHAI 2 BÊN ---------- */
+.team-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: stretch;
+}
+.team-col {
+  background: #fff;
+  border: 1px solid var(--line-light);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.team-col.misa { border-top: 4px solid var(--misa-blue); }
+.team-col.fuji { border-top: 4px solid var(--gold); }
+.team-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.team-head img { height: 30px; width: auto; object-fit: contain; }
+.team-head span {
+  font: 700 11.5px var(--f-head);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: var(--misa-blue);
+}
+.team-col.fuji .team-head span { background: #fef3c7; color: #92400e; }
+.team-photo {
+  width: 100%;
+  height: 148px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 1px solid var(--line-light);
+}
+.team-role {
+  padding: 11px 13px;
+  border-radius: 11px;
+  background: #f8fafd;
+  border: 1px solid #e3ebf7;
+}
+.team-role b { display: block; font: 700 13.5px var(--f-head); color: var(--ink-light); margin-bottom: 2px; }
+.team-role span { font-size: 12.8px; color: var(--ink-light-2); line-height: 1.45; }
+
+/* ---------- TRANG 17: BỘ LỌC 64 QUY TRÌNH ---------- */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.filter-btns { display: flex; flex-wrap: wrap; gap: 8px; }
+.f-btn {
+  padding: 8px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--line-light);
+  background: #fff;
+  color: var(--ink-light-2);
+  font: 600 12.5px var(--f-head);
+  transition: all 0.2s;
+}
+.f-btn.on {
+  background: var(--misa-blue);
+  border-color: var(--misa-blue);
+  color: #fff;
+}
+.f-count {
+  font: 700 12px var(--f-head);
+  color: var(--misa-blue);
+  background: #e8f1ff;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+.note-box {
+  margin-top: 14px;
+  padding: 13px 16px;
+  border-radius: 12px;
+  background: #f0f7ff;
+  border: 1px solid #bfd8ff;
+  font-size: 13px;
+  color: #1e3a8a;
+  line-height: 1.5;
+}
+.verdict-bar {
+  margin-top: 16px;
+  padding: 15px 18px;
+  border-radius: 14px;
+  background: linear-gradient(95deg, #0f2147 0%, #153166 100%);
+  color: #e2e8f0;
+  font-size: 13.5px;
+  line-height: 1.55;
+  border-left: 4px solid var(--gold);
+  box-shadow: var(--shadow-sm);
+}
+.verdict-bar strong { color: var(--gold); }
+
+.anchor-strip {
+  margin-bottom: 16px;
+  padding: 11px 16px;
+  border-radius: 12px;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+  font: 600 13px var(--f-head);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.anchor-strip strong { color: #047857; font-weight: 800; }
+
+/* ---------- TRANG 18: PHƯƠNG ÁN ĐẦU TƯ (2 OPTION + 3 THẺ BENTO + BẢNG) ---------- */
+.price-switch {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.p-opt {
+  text-align: left;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 1.5px solid var(--line-light);
+  background: #fff;
+  transition: all 0.25s;
+}
+.p-opt strong { display: block; font: 700 14.5px var(--f-head); color: var(--ink-light); margin-bottom: 3px; }
+.p-opt small { display: block; font-size: 12.5px; color: var(--ink-light-3); }
+.p-opt.on {
+  border-color: var(--misa-blue);
+  background: #f0f7ff;
+  box-shadow: 0 10px 26px rgba(0, 102, 204, 0.14);
+}
+.p-opt.on strong { color: var(--misa-blue); }
+
+.tier-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-bottom: 16px;
+}
+.tier-card {
+  background: #fff;
+  border: 1px solid var(--line-light);
+  border-radius: 16px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  position: relative;
+}
+.tier-card.best {
+  border: 2px solid var(--misa-blue);
+  background: linear-gradient(180deg, #f3f8ff 0%, #ffffff 100%);
+  box-shadow: 0 16px 38px rgba(0, 102, 204, 0.14);
+}
+.tier-badge {
+  position: absolute;
+  top: -11px;
+  right: 16px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--misa-blue);
+  color: #fff;
+  font: 700 10.5px var(--f-head);
+}
+.tier-head { font: 700 15px var(--f-head); color: var(--ink-light); }
+.tier-sub { font-size: 12px; color: var(--ink-light-3); }
+.tier-mo {
+  margin-top: 6px;
+  font: 800 26px var(--f-head);
+  color: var(--misa-blue);
+  letter-spacing: -0.02em;
+}
+.tier-mo small { font: 600 12px var(--f-head); color: var(--ink-light-3); }
+.tier-total {
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--line-light);
+  font-size: 12.5px;
+  color: var(--ink-light-2);
+  display: flex;
+  justify-content: space-between;
+}
+.tier-save { font: 700 12px var(--f-head); color: var(--green); }
+
+/* ---------- TRANG 19: CẢM ƠN & CO-BRANDING FINALE ---------- */
+.fin-wrap {
+  text-align: center;
+  max-width: 920px;
+  margin: 0 auto;
+}
+.fin-logos {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(148, 179, 232, 0.25);
+  margin-bottom: 20px;
+}
+.fin-logos img { height: 28px; width: auto; object-fit: contain; }
+.fin-logos span { color: var(--gold); font: 700 16px var(--f-head); }
+
+.fin-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  text-align: left;
+  margin: 24px 0;
+}
+.fin-card {
+  background: var(--bg-dark-card);
+  border: 1px solid var(--line-dark);
+  border-radius: 15px;
+  padding: 18px;
+}
+.fin-card i {
+  font-style: normal;
+  font: 800 12px var(--f-head);
+  color: var(--gold);
+  letter-spacing: 0.06em;
+}
+.fin-card h3 { font: 700 15.5px var(--f-head); margin: 6px 0; color: #fff; }
+.fin-card p { margin: 0; font-size: 13px; color: var(--ink-dark-2); line-height: 1.52; }
+
+.fin-cta {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+.btn-pri {
+  text-decoration: none;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: var(--misa-blue);
+  color: #fff;
+  font: 700 13.5px var(--f-head);
+  border: 1px solid var(--sky);
+  box-shadow: 0 12px 28px rgba(0, 102, 204, 0.35);
+  transition: transform 0.2s, background 0.2s;
+}
+.btn-pri:hover { transform: translateY(-2px); background: var(--misa-blue-bright); }
+.btn-sec {
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  color: #e2e8f0;
+  font: 600 13.5px var(--f-head);
+  border: 1px solid var(--line-dark);
+}
+.btn-sec:hover { background: rgba(255, 255, 255, 0.14); }
+
+.fin-org {
+  display: inline-block;
+  padding: 16px 24px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(148, 179, 232, 0.2);
+}
+.fin-org strong { display: block; font: 700 14.5px var(--f-head); color: var(--sky); margin-bottom: 4px; }
+.fin-org small { display: block; font-size: 12.5px; color: var(--ink-dark-3); }
+.fin-org p { margin: 8px 0 0; font: 700 13.5px var(--f-head); color: #fff; }
+
+/* ---------- RESPONSIVE BƯỚC 5 ---------- */
+@media (max-width: 980px) {
+  .ai-compare, .team-grid, .price-switch { grid-template-columns: 1fr; }
+  .rm-track {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+  }
+  .rm-track::-webkit-scrollbar { display: none; }
+  .rm-card { flex: 0 0 78%; scroll-snap-align: start; transform: none; opacity: 1; }
+  .rm-card.on { transform: none; }
+  .tier-grid, .ai-pillars, .fin-steps { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   BƯỚC 6: COACH-MARK SPOTLIGHT TOUR (.coach-layer)
+   ========================================================================== */
+.coach-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 130;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.28s ease, visibility 0.28s;
+}
+.coach-layer.open {
+  pointer-events: auto;
+  opacity: 1;
+  visibility: visible;
+}
+.coach-ring {
+  position: fixed;
+  border-radius: 14px;
+  border: 2.5px solid var(--gold);
+  box-shadow: 0 0 0 4px rgba(246, 196, 84, 0.26), 0 0 0 9999px rgba(5, 11, 24, 0.74);
+  pointer-events: none;
+  transition: left 0.35s var(--ease), top 0.35s var(--ease), width 0.35s var(--ease), height 0.35s var(--ease);
+}
+.coach-hand {
+  position: absolute;
+  right: -14px;
+  bottom: -18px;
+  font-size: 24px;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.55));
+  animation: coachTap 1.4s ease-in-out infinite;
+}
+@keyframes coachTap {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-4px, -5px) scale(0.92); }
+}
+
+.coach-card {
+  position: fixed;
+  width: min(350px, calc(100vw - 28px));
+  background: #0c1b3a;
+  color: #f8fafc;
+  border: 1.5px solid rgba(108, 192, 255, 0.5);
+  border-radius: 16px;
+  padding: 18px 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  transition: left 0.35s var(--ease), top 0.35s var(--ease);
+}
+.coach-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.coach-step {
+  font: 700 11px var(--f-head);
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(246, 196, 84, 0.18);
+  color: var(--gold);
+}
+.coach-skip {
+  background: none;
+  border: 0;
+  color: #94a3b8;
+  font: 600 12px var(--f-head);
+  padding: 2px 6px;
+}
+.coach-skip:hover { color: #fff; }
+.coach-card h4 {
+  margin: 0 0 6px;
+  font: 700 16px var(--f-head);
+  color: #fff;
+}
+.coach-card p {
+  margin: 0 0 14px;
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.52;
+}
+.coach-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+.coach-dots { display: flex; gap: 5px; }
+.coach-dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(148, 179, 232, 0.3);
+}
+.coach-dots i.on {
+  width: 18px;
+  border-radius: 999px;
+  background: var(--gold);
+}
+.coach-btns { display: flex; gap: 7px; }
+.coach-btn {
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 179, 232, 0.32);
+  background: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+  font: 600 12px var(--f-head);
+}
+.coach-btn.pri {
+  background: var(--misa-blue);
+  border-color: var(--sky);
+  color: #fff;
+}
+.coach-btn.pri:hover { background: var(--misa-blue-bright); }

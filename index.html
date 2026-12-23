@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="css/layout.css">
   <link rel="stylesheet" href="css/sections.css">
   <link rel="stylesheet" href="css/demos.css">
+  <link rel="stylesheet" href="css/closing.css">
 </head>
 <body>
 
@@ -642,6 +643,10 @@
                 <img src="assets/icons/vanthu.svg" alt="AMIS Văn thư">
                 <div><b>AMIS Văn thư</b><span>Sổ công văn đến/đi (Ban QL KCN, Sở TN&amp;MT, PCCC, UBND), trình bút phê &amp; chuyển tiếp liền mạch VP Hà Nội ↔ Bắc Ninh.</span></div>
               </div>
+              <div class="app-item">
+                <img src="assets/icons/phonghop.svg" alt="AMIS Phòng họp">
+                <div><b>AMIS Phòng họp <small style="color:var(--misa-blue);font-weight:700">(Kèm sẵn gói Professional)</small></b><span>Lịch họp giao ban tuần 9 dự án, đặt phòng họp 2 văn phòng &amp; chuyển trực tiếp kết luận họp thành đầu việc.</span></div>
+              </div>
             </div>
           </div>
 
@@ -679,61 +684,131 @@
         <p class="eyebrow rv"><span class="eb-n">10</span><span>Phần 03 · Demo tương tác 01</span><span class="eb-sep">›</span><span>AMIS Công việc</span></p>
         <h2 class="rv">Quản lý 9 khu dự án &amp; <span class="g">Báo cáo tiến độ realtime cho Giám đốc</span></h2>
 
-        <div class="demo-shell rv" data-demo="cv" data-overview="Toàn cảnh bảng điều hành 9 khu dự án FUJI trên AMIS Công việc — bấm từng bước để xem Camera phóng to.">
-          <div class="demo-viewport">
-            <div class="demo-cam">
-              <div class="ui-top">
-                <div class="ui-top-l"><img src="assets/icons/congviec.svg" alt=""><span>AMIS Công việc · Không gian 09 Khu dự án FUJI</span></div>
-                <span style="color:var(--sky);font-size:11.5px">60 nhân sự · 8 Bộ phận</span>
+        <div class="demo-shell rv" data-demo="cv" data-lb-title="AMIS Công việc — Cơ cấu FUJI Phúc Long &amp; Điều hành 9 Khu dự án" data-overview="Giao diện AMIS Công việc chuẩn dữ liệu FUJI Phúc Long — nét 100% Vector, bấm khung màn hình để soi toàn màn hình.">
+          <div class="win-frame">
+            <div class="win-bar">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="win-url">🔒 amisapp.misa.vn/task/project · FUJI Phúc Long · 09 Khu dự án</span>
+              <div class="win-actions">
+                <span class="win-live">Vector 4K</span>
+                <button class="win-zoom-btn" type="button">🔍 Soi chi tiết</button>
               </div>
+            </div>
+            <div class="demo-viewport is-vector" title="Bấm để phóng to toàn màn hình siêu nét">
+              <div class="demo-cam">
+                <div class="amis-app">
+                  <div class="amis-hdr">
+                    <div class="amis-hdr-l">
+                      <img src="assets/icons/congviec.svg" alt="AMIS Công việc">
+                      <b>AMIS Công việc</b>
+                      <div class="amis-tabs" data-focus="cv-2">
+                        <span class="on">Bảng Kanban</span>
+                        <span>Danh sách</span>
+                        <span>Gantt</span>
+                        <span>Báo cáo</span>
+                      </div>
+                    </div>
+                    <span class="amis-pill blue">60 nhân sự · 8 Ban</span>
+                  </div>
 
-              <div class="kb-grid">
-                <div class="kb-col" data-focus="cv-1">
-                  <div class="kb-h"><span>KCN Việt Hàn</span><span>78%</span></div>
-                  <div class="kb-item"><b>Xin cấp phép đấu nối hạ tầng</b><span>Ban Đầu tư · Hạn 28/12</span><span class="kb-pill">Đang thực hiện</span></div>
-                  <div class="kb-item"><b>Nghiệm thu tuyến đường nội khu</b><span>Ban XD &amp; ME · Hạn 30/12</span><span class="kb-pill">Đúng tiến độ</span></div>
+                  <div class="cv-body">
+                    <aside class="cv-side" data-focus="cv-1">
+                      <div class="cv-org">FUJI PHÚC LONG</div>
+                      <div class="cv-dept on"><span><i style="background:#38bdf8"></i>Ban Đầu tư dự án</span><small>9 DA</small></div>
+                      <div class="cv-dept"><span><i style="background:#f59e0b"></i>Ban Tài chính</span><small>2 VP</small></div>
+                      <div class="cv-dept"><span><i style="background:#ec4899"></i>Ban Hành chính</span><small>HN·BN</small></div>
+                      <div class="cv-dept"><span><i style="background:#22c55e"></i>Bộ phận GPMB</span><small>12 hộ</small></div>
+                      <div class="cv-dept"><span><i style="background:#a855f7"></i>Ban Xây dựng &amp; ME</span><small>5 gói</small></div>
+                      <div class="cv-dept"><span><i style="background:#14b8a6"></i>Ban QL Trạm XLNT</span><small>24/7</small></div>
+                      <div class="cv-dept"><span><i style="background:#64748b"></i>Ban Khách hàng</span><small>KCN</small></div>
+                    </aside>
+
+                    <div class="cv-board">
+                      <div class="cv-col" data-focus="cv-3">
+                        <div class="cv-col-h c1"><span>01. Pháp lý &amp; Đầu tư</span><span>78%</span></div>
+                        <div class="cv-cards">
+                          <div class="cv-card late">
+                            <div class="cv-tags"><span class="cv-tag urg">⚡ Khẩn cấp</span><span class="cv-tag imp">KCN Việt Hàn</span></div>
+                            <b>Xin cấp phép đấu nối hạ tầng &amp; PCCC</b>
+                            <div class="cv-meta"><span>Ban Đầu tư</span><span class="due-late">⚠ Quá hạn 2 ngày</span></div>
+                          </div>
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">Đang xử lý</span></div>
+                            <b>Hoàn thiện hồ sơ GCNQSDĐ phân khu B</b>
+                            <div class="cv-meta"><span>Ban Đầu tư</span><span>Hạn: 30/12</span></div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cv-col" data-focus="cv-4">
+                        <div class="cv-col-h c2"><span>02. Bồi thường &amp; GPMB</span><span>64%</span></div>
+                        <div class="cv-cards">
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag imp">CCN Tăng Tiến</span><span class="cv-tag ok">✓ 8/12</span></div>
+                            <b>Chi trả bồi thường GPMB đợt 3 (12 hộ dân)</b>
+                            <div class="cv-meta"><span>GPMB ↔ Tài chính</span><span>Hạn: 28/12</span></div>
+                          </div>
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">Dự án Luxshare</span></div>
+                            <b>Kiểm đếm &amp; bàn giao mặt bằng lô B4</b>
+                            <div class="cv-meta"><span>BP GPMB</span><span class="due-ok">Đúng tiến độ</span></div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cv-col">
+                        <div class="cv-col-h c3"><span>03. Hạ tầng &amp; XLNT</span><span>91%</span></div>
+                        <div class="cv-cards">
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">NOXH Nội Hoàng</span></div>
+                            <b>Nghiệm thu tuyến đường nội khu D2</b>
+                            <div class="cv-meta"><span>Ban XD &amp; ME</span><span class="due-ok">✓ 6/6 hạng mục</span></div>
+                          </div>
+                          <div class="cv-card">
+                            <div class="cv-tags"><span class="cv-tag ok">Trạm XLNT</span></div>
+                            <b>Báo cáo quan trắc tự động Q4/2026</b>
+                            <div class="cv-meta"><span>Ban QL XLNT</span><span class="due-ok">Đã nộp</span></div>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="cv-kpi-bar">
+                        <div><b>92,4%</b><span>Hoàn thành đúng hạn tháng 12</span></div>
+                        <div><b style="color:#dc2626">02 việc</b><span>Cảnh báo đỏ cần GĐ tháo gỡ</span></div>
+                        <div><b style="color:#059669">0 phút</b><span>Chờ tổng hợp báo cáo Excel</span></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button class="hs-pin" type="button" data-step="0" style="left:9%;top:42%;" aria-label="Điểm 1">1</button>
+                  <button class="hs-pin" type="button" data-step="1" style="left:36%;top:5.5%;" aria-label="Điểm 2">2</button>
+                  <button class="hs-pin" type="button" data-step="2" style="left:35%;top:32%;" aria-label="Điểm 3">3</button>
+                  <button class="hs-pin" type="button" data-step="3" style="left:60%;top:32%;" aria-label="Điểm 4">4</button>
                 </div>
-
-                <div class="kb-col" data-focus="cv-2">
-                  <div class="kb-h"><span>CCN Tăng Tiến</span><span style="color:var(--gold)">64%</span></div>
-                  <div class="kb-item late" data-focus="cv-3"><b>Chi trả GPMB đợt 3 (12 hộ)</b><span>Bộ phận GPMB ↔ Tài chính</span><span class="kb-pill">⚠ Quá hạn 2 ngày</span></div>
-                  <div class="kb-item"><b>Hoàn thiện hồ sơ GCNQSDĐ</b><span>Ban Đầu tư · Hạn 05/01</span><span class="kb-pill">Chờ duyệt</span></div>
-                </div>
-
-                <div class="kb-col">
-                  <div class="kb-h"><span>NOXH &amp; Luxshare</span><span style="color:#4ade80">91%</span></div>
-                  <div class="kb-item"><b>Bàn giao mặt bằng lô B4 Luxshare</b><span>Ban Khách hàng · Hạn 26/12</span><span class="kb-pill">Sắp hoàn thành</span></div>
-                  <div class="kb-item"><b>Quan trắc Trạm XLNT định kỳ</b><span>Ban QL Trạm XLNT</span><span class="kb-pill">Đã báo cáo</span></div>
-                </div>
-              </div>
-
-              <div class="kb-summary" data-focus="cv-4">
-                <div><b>92,4%</b><span>Tỷ lệ hoàn thành đúng hạn tháng 12</span></div>
-                <div><b style="color:var(--gold)">03 việc</b><span>Cần Giám đốc tháo gỡ ngay</span></div>
-                <div><b style="color:#4ade80">0 phút</b><span>Thời gian chờ tổng hợp Excel</span></div>
               </div>
             </div>
             <div class="demo-caption"><b>Toàn cảnh</b><span>Đang khởi chạy mô phỏng...</span></div>
           </div>
 
           <div class="demo-panel">
-            <div class="demo-ctrl"><span>4 bước nghiệp vụ</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
-            <button class="d-step" type="button" data-target="cv-1" data-note="Mỗi KCN/CCN là 1 không gian riêng — giao việc cha–con rõ người chịu trách nhiệm, không trôi tin nhắn như Zalo.">
-              <strong>1. Tách rõ không gian 9 khu dự án</strong>
-              <small>KCN Việt Hàn, CCN Tăng Tiến, NOXH, Luxshare quản lý tập trung.</small>
+            <div class="demo-ctrl"><span>4 điểm nghiệp vụ</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
+            <button class="d-step" type="button" data-target="cv-1" data-note="Cơ cấu FUJI Phúc Long tách rõ 8 Ban chuyên môn và 2 Văn phòng Hà Nội ↔ Bắc Ninh — không trôi tin nhắn như Zalo.">
+              <div class="d-step-head"><span class="d-step-num">01</span><strong>Cơ cấu 8 Ban &amp; 2 Văn phòng FUJI</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Phân quyền rõ từng ban chuyên môn, tách sạch không gian VP Hà Nội ↔ VP Bắc Ninh — giao việc rõ người chịu trách nhiệm.</small></div>
             </button>
-            <button class="d-step" type="button" data-target="cv-2" data-note="Liên kết trực tiếp đầu việc giữa Bộ phận GPMB, Ban Tài chính và Ban Đầu tư trên cùng 1 thẻ việc.">
-              <strong>2. Phối hợp liên phòng ban xuyên suốt</strong>
-              <small>Rõ người thực hiện, người phối hợp và hạn chót từng bước.</small>
+            <button class="d-step" type="button" data-target="cv-2" data-note="Trên cùng 1 dự án, Ban Giám đốc chuyển tức thì giữa Bảng Kanban, Danh sách, biểu đồ Gantt &amp; Báo cáo tỷ lệ đúng hạn.">
+              <div class="d-step-head"><span class="d-step-num">02</span><strong>Đa góc nhìn: Bảng · Gantt · Báo cáo</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Giám đốc đi công tác mở điện thoại thấy ngay tiến độ 9 khu dự án theo Kanban, Gantt hoặc báo cáo realtime.</small></div>
             </button>
-            <button class="d-step" type="button" data-target="cv-3" data-note="Hạng mục GPMB quá hạn 2 ngày lập tức bật cảnh báo đỏ gửi thẳng về điện thoại Ban Giám đốc.">
-              <strong>3. Tự động cảnh báo đỏ việc trễ hạn</strong>
-              <small>Phát hiện điểm nghẽn sớm thay vì đợi tới cuộc họp giao ban tuần.</small>
+            <button class="d-step" type="button" data-target="cv-3" data-note="Hạng mục Xin cấp phép đấu nối hạ tầng KCN Việt Hàn quá hạn 2 ngày lập tức bật cảnh báo đỏ gửi thẳng về điện thoại Ban Giám đốc.">
+              <div class="d-step-head"><span class="d-step-num">03</span><strong>Cảnh báo đỏ việc quá hạn &amp; khẩn cấp</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Phát hiện điểm nghẽn pháp lý sớm ngay khi phát sinh thay vì đợi tới cuộc họp giao ban tuần.</small></div>
             </button>
-            <button class="d-step" type="button" data-target="cv-4" data-note="Dashboard tổng hợp tỷ lệ đúng hạn của 8 bộ phận theo thời gian thực — chấm dứt làm báo cáo Excel thủ công.">
-              <strong>4. Dashboard Giám đốc realtime</strong>
-              <small>Đo hiệu suất từng ban &amp; cá nhân khách quan 100%.</small>
+            <button class="d-step" type="button" data-target="cv-4" data-note="Phối hợp liên phòng ban giữa Bộ phận GPMB ↔ Ban Tài chính trên cùng 1 thẻ việc (Chi trả GPMB đợt 3 CCN Tăng Tiến).">
+              <div class="d-step-head"><span class="d-step-num">04</span><strong>Liên thông GPMB ↔ Tài chính ↔ Bàn giao</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Rõ người thực hiện, người phối hợp và hạn chót từng bước xuyên suốt tới bàn giao lô đất.</small></div>
             </button>
+            <p class="demo-hint">💡 Mẹo: Bấm trực tiếp vào khung màn hình hoặc nút <strong>Soi chi tiết</strong> để phóng to toàn màn hình siêu nét.</p>
           </div>
         </div>
       </div>
@@ -745,66 +820,105 @@
         <p class="eyebrow rv"><span class="eb-n">11</span><span>Phần 03 · Demo tương tác 02</span><span class="eb-sep">›</span><span>AMIS Quy trình &amp; WeSign</span></p>
         <h2 class="rv">Phê duyệt Tạm ứng, Mua sắm &amp; Hợp đồng — <span class="g">1 chạm không chờ bản giấy</span></h2>
 
-        <div class="demo-shell rv" data-demo="qt" data-overview="Mô phỏng luồng Đề nghị mua hóa chất Trạm XLNT tự động rẽ nhánh hạn mức &amp; ký số WeSign.">
-          <div class="demo-viewport">
-            <div class="demo-cam">
-              <div class="ui-top">
-                <div class="ui-top-l"><img src="assets/icons/quytrinh.svg" alt=""><span>AMIS Quy trình × WeSign · Luồng Mua sắm vật tư</span></div>
-                <span style="color:var(--misa-blue);font-size:11.5px">Mã phiếu: MS-2026-148</span>
+        <div class="demo-shell rv" data-demo="qt" data-lb-title="AMIS Quy trình &amp; WeSign — Đề nghị mua hóa chất Trạm XLNT (KCN Việt Hàn)" data-overview="Giao diện AMIS Quy trình × WeSign chuẩn nghiệp vụ FUJI — AI AVA tóm tắt &amp; rẽ nhánh hạn mức tự động, nét 100% Vector.">
+          <div class="win-frame">
+            <div class="win-bar">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="win-url">🔒 amisapp.misa.vn/process · Phiếu MS-2026/148 · Mua sắm vật tư XLNT</span>
+              <div class="win-actions">
+                <span class="win-live">Vector 4K</span>
+                <button class="win-zoom-btn" type="button">🔍 Soi chi tiết</button>
               </div>
+            </div>
+            <div class="demo-viewport is-vector" title="Bấm để phóng to toàn màn hình siêu nét">
+              <div class="demo-cam">
+                <div class="amis-app">
+                  <div class="amis-hdr">
+                    <div class="amis-hdr-l">
+                      <img src="assets/icons/quytrinh.svg" alt="AMIS Quy trình">
+                      <b>Đề nghị mua hóa chất Trạm XLNT — KCN Việt Hàn</b>
+                      <span class="amis-pill amber">Chờ Giám đốc duyệt</span>
+                    </div>
+                    <div class="qt-head-act" data-focus="qt-4">
+                      <span class="qt-btn-sec">Trả về</span>
+                      <span class="qt-btn-pri">✓ Duyệt &amp; Ký số WeSign</span>
+                    </div>
+                  </div>
 
-              <div class="wf-ticket" data-focus="qt-1">
-                <div>
-                  <b>Đề nghị mua hóa chất vận hành Trạm XLNT (KCN Việt Hàn)</b>
-                  <small>Người đề xuất: Ban QL Trạm XLNT · Đính kèm 3 báo giá NCC</small>
-                </div>
-                <span class="wf-amt">85.000.000 VNĐ</span>
-              </div>
+                  <div class="qt-body">
+                    <div class="qt-left">
+                      <div class="qt-ava" data-focus="qt-1">
+                        <div class="qt-ava-h">✨ AI MISA AVA · Tóm tắt hồ sơ trong 5 giây</div>
+                        <p>Ngày <strong>22/12/2026</strong>, <strong>Ban QL Trạm XLNT</strong> lập đề nghị mua hóa chất xử lý nước thải Q1/2027 trị giá <strong>85.000.000 VNĐ</strong> (đã kèm đủ 3 báo giá NCC). <strong>Ban Tài chính</strong> đã thẩm định đúng định mức ngân sách KCN Việt Hàn → hệ thống tự động rẽ nhánh trình <strong>Giám đốc</strong> phê duyệt &amp; ký số WeSign.</p>
+                      </div>
 
-              <div class="wf-nodes">
-                <div class="wf-node">
-                  <b>1. Đề xuất</b><span>Ban QL Trạm XLNT</span><span class="wf-st">✓ Đã gửi 08:15</span>
-                </div>
-                <div class="wf-node" data-focus="qt-2">
-                  <b>2. Thẩm định</b><span>Ban Tài chính</span><span class="wf-st">✓ Đúng định mức</span>
-                </div>
-                <div class="wf-node branch" data-focus="qt-3">
-                  <b>3. Rẽ nhánh tự động</b><span>Giá trị &gt; 50 triệu</span><span class="wf-st">→ Trình Giám đốc</span>
-                </div>
-                <div class="wf-node">
-                  <b>4. Ký &amp; Chi</b><span>WeSign + Kế toán</span><span class="wf-st">Đang chờ ký</span>
-                </div>
-              </div>
+                      <div class="qt-form" data-focus="qt-2">
+                        <label>Đơn vị đề xuất</label><div class="val">Ban QL Trạm XLNT (Văn phòng Bắc Ninh)</div>
+                        <label>Hạng mục chi</label><div class="val">Hóa chất Polymer &amp; PAC vận hành Trạm XLNT Q1/2027</div>
+                        <label>Giá trị đề nghị</label><div class="val money">85.000.000 VNĐ <span class="amis-pill amber" style="margin-left:6px">Hạn mức &gt; 50 triệu</span></div>
+                        <label>Hạn cấp vật tư</label><div class="val">28/12/2026 · Dự án KCN Việt Hàn</div>
+                        <label>Chứng từ gốc</label>
+                        <div class="qt-files">
+                          <span class="qt-file">📄 03_Bao_Gia_NCC.pdf</span>
+                          <span class="qt-file">📄 To_Trinh_MS148.docx</span>
+                        </div>
+                      </div>
+                    </div>
 
-              <div class="wf-mobile" data-focus="qt-4">
-                <div>
-                  <b>Điện thoại Giám đốc (đang công tác Bắc Ninh)</b>
-                  <small>Xem đủ 3 báo giá + thẩm định Tài chính → Bấm Phê duyệt &amp; Ký số WeSign trong 15 giây.</small>
+                    <div class="qt-steps" data-focus="qt-3">
+                      <div class="qt-steps-h"><span>Các bước thực hiện</span><span style="color:var(--misa-blue)">Bước 4/5</span></div>
+                      <div class="qt-st done">
+                        <span class="qt-dot">✓</span>
+                        <div><b>1. Lập đề nghị &amp; đính 3 báo giá</b><small>Ban QL Trạm XLNT · 22/12 08:15</small></div>
+                      </div>
+                      <div class="qt-st done">
+                        <span class="qt-dot">✓</span>
+                        <div><b>2. Thẩm định định mức ngân sách</b><small>Ban Tài chính · 22/12 09:02</small></div>
+                      </div>
+                      <div class="qt-st done">
+                        <span class="qt-dot">✓</span>
+                        <div><b>3. Rẽ nhánh tự động (&gt; 50 triệu)</b><small>Hệ thống AMIS · 22/12 09:02</small></div>
+                      </div>
+                      <div class="qt-st now">
+                        <span class="qt-dot">4</span>
+                        <div><b>4. Phê duyệt &amp; Ký số WeSign</b><small>Giám đốc · 1 chạm trên mobile</small></div>
+                      </div>
+                      <div class="qt-st wait">
+                        <span class="qt-dot">5</span>
+                        <div><b>5. Kế toán chi tiền &amp; lưu sổ</b><small>Ban Tài chính · Tự động sau ký</small></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button class="hs-pin" type="button" data-step="0" style="left:31%;top:23%;" aria-label="Điểm 1">1</button>
+                  <button class="hs-pin" type="button" data-step="1" style="left:31%;top:62%;" aria-label="Điểm 2">2</button>
+                  <button class="hs-pin" type="button" data-step="2" style="left:82%;top:45%;" aria-label="Điểm 3">3</button>
+                  <button class="hs-pin" type="button" data-step="3" style="left:84%;top:5.5%;" aria-label="Điểm 4">4</button>
                 </div>
-                <span class="wf-sign-btn">✓ Duyệt &amp; Ký số</span>
               </div>
             </div>
             <div class="demo-caption"><b>Toàn cảnh</b><span>Đang khởi chạy mô phỏng...</span></div>
           </div>
 
           <div class="demo-panel">
-            <div class="demo-ctrl"><span>4 bước phê duyệt</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
-            <button class="d-step" type="button" data-target="qt-1" data-note="Nhân sự công trường/Trạm XLNT lập đề xuất theo biểu mẫu chuẩn, đính kèm đủ báo giá — không gửi ảnh mờ qua Zalo.">
-              <strong>1. Lập tờ trình theo mẫu chuẩn</strong>
-              <small>Bắt buộc đủ thông tin &amp; báo giá NCC trước khi gửi duyệt.</small>
+            <div class="demo-ctrl"><span>4 điểm phê duyệt</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
+            <button class="d-step" type="button" data-target="qt-1" data-note="AI MISA AVA tự động tóm tắt ai đề nghị, số tiền 85 triệu, đủ 3 báo giá và kết quả thẩm định Tài chính — Giám đốc đọc 5 giây là nắm trọn hồ sơ.">
+              <div class="d-step-head"><span class="d-step-num">01</span><strong>AI AVA tóm tắt hồ sơ trong 5 giây</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Không phải lội hàng chục tin nhắn Zalo hay mở từng file đính kèm — AI tóm tắt ngay số tiền, mục đích &amp; cấp đã duyệt.</small></div>
             </button>
-            <button class="d-step" type="button" data-target="qt-2" data-note="Ban Tài chính kiểm tra định mức ngân sách &amp; lưu vết ý kiến thẩm định minh bạch ngay trên phiếu.">
-              <strong>2. Ban Tài chính thẩm định online</strong>
-              <small>Rõ người thẩm định, thời gian xử lý và lý do phê duyệt.</small>
+            <button class="d-step" type="button" data-target="qt-2" data-note="Biểu mẫu chuẩn bắt buộc đủ hạng mục, số tiền, dự án KCN Việt Hàn và đính kèm đủ 3 báo giá NCC trước khi gửi duyệt.">
+              <div class="d-step-head"><span class="d-step-num">02</span><strong>Biểu mẫu &amp; chứng từ chuẩn hóa 100%</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Kiểm soát chặt định mức chi tiêu và hồ sơ đầu vào — chấm dứt cảnh chụp ảnh phiếu giấy mờ qua Zalo.</small></div>
             </button>
-            <button class="d-step" type="button" data-target="qt-3" data-note="Hệ thống tự động rẽ nhánh theo giá trị (&gt; 50 triệu trình Giám đốc, ≤ 50 triệu Phó GĐ duyệt) — không gửi nhầm người.">
-              <strong>3. Rẽ nhánh hạn mức tự động</strong>
-              <small>Đúng thẩm quyền phê duyệt theo quy chế tài chính FUJI.</small>
+            <button class="d-step" type="button" data-target="qt-3" data-note="Hệ thống tự động rẽ nhánh theo giá trị (&gt; 50 triệu trình Giám đốc) và lưu vết minh bạch 5 bước tới từng phút.">
+              <div class="d-step-head"><span class="d-step-num">03</span><strong>Rẽ nhánh hạn mức &amp; lưu vết từng phút</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Biết ngay hồ sơ đang dừng ở bộ phận nào, đúng thẩm quyền phê duyệt theo quy chế tài chính FUJI.</small></div>
             </button>
-            <button class="d-step" type="button" data-target="qt-4" data-note="Giám đốc đi công tác vẫn duyệt &amp; ký số WeSign hợp pháp chỉ trong 15 giây — rút thời gian duyệt từ 3 ngày xuống &lt; 2 giờ.">
-              <strong>4. Duyệt &amp; ký số WeSign 1 chạm</strong>
-              <small>Chứng từ có giá trị pháp lý ngay lập tức, không chờ bản giấy.</small>
+            <button class="d-step" type="button" data-target="qt-4" data-note="Ban lãnh đạo đi công tác vẫn duyệt &amp; ký số WeSign hợp pháp 1 chạm trên điện thoại — rút thời gian duyệt từ 3 ngày xuống &lt; 2 giờ.">
+              <div class="d-step-head"><span class="d-step-num">04</span><strong>Duyệt &amp; ký số WeSign 1 chạm mọi nơi</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Chứng từ ký số có giá trị pháp lý ngay lập tức, kế toán nhận lệnh chi tiền không phải chờ bản giấy.</small></div>
             </button>
+            <p class="demo-hint">💡 Mẹo: Bấm trực tiếp vào khung màn hình hoặc nút <strong>Soi chi tiết</strong> để phóng to toàn màn hình siêu nét.</p>
           </div>
         </div>
       </div>
@@ -816,38 +930,67 @@
         <p class="eyebrow rv"><span class="eb-n">12</span><span>Phần 03 · Demo tương tác 03</span><span class="eb-sep">›</span><span>AMIS Văn thư</span></p>
         <h2 class="rv">Công văn đi/đến liền mạch giữa <span class="g">VP Hà Nội ↔ VP Bắc Ninh</span></h2>
 
-        <div class="demo-shell rv" data-demo="vt" data-overview="Mô phỏng tiếp nhận, bút phê và luân chuyển công văn Ban QL KCN giữa VP Hà Nội và VP Bắc Ninh.">
-          <div class="demo-viewport">
-            <div class="demo-cam">
-              <div class="ui-top">
-                <div class="ui-top-l"><img src="assets/icons/vanthu.svg" alt=""><span>AMIS Văn thư · Sổ Công văn đến điện tử 2026</span></div>
-                <span style="color:var(--gold);font-size:11.5px">Số đến: CV-2026/084</span>
+        <div class="demo-shell rv" data-demo="vt" data-lb-title="AMIS Văn thư — Sổ Công văn đến điện tử VP Hà Nội ↔ VP Bắc Ninh" data-overview="Giao diện AMIS Văn thư chuẩn dữ liệu FUJI: tiếp nhận, bút phê và luân chuyển công văn giữa VP Hà Nội và VP Bắc Ninh.">
+          <div class="win-frame">
+            <div class="win-bar">
+              <span class="win-dots"><i></i><i></i><i></i></span>
+              <span class="win-url">🔒 amisapp.misa.vn/dispatch · Sổ Công văn đến điện tử 2026</span>
+              <div class="win-actions">
+                <span class="win-live">Vector 4K</span>
+                <button class="win-zoom-btn" type="button">🔍 Soi chi tiết</button>
               </div>
-
-              <div class="vt-grid">
-                <div class="vt-box" data-focus="vt-1">
-                  <b>Công văn số 84/BQLKCN-MT · Ban QL các KCN Bắc Giang</b>
-                  <div class="vt-meta">
-                    • Trích yếu: V/v rà soát hồ sơ môi trường KCN Việt Hàn<br>
-                    • Tiếp nhận: Ban Hành chính (VP Bắc Ninh) · 09:05<br>
-                    • Đính kèm: <u>CV84_BQLKCN.pdf</u> (Đã đóng dấu đến điện tử)
+            </div>
+            <div class="demo-viewport is-vector" title="Bấm để phóng to toàn màn hình siêu nét">
+              <div class="demo-cam">
+                <div class="amis-app">
+                  <div class="amis-hdr">
+                    <div class="amis-hdr-l">
+                      <img src="assets/icons/vanthu.svg" alt="AMIS Văn thư">
+                      <b>AMIS Văn thư · Sổ Công văn đến 2026</b>
+                      <span class="amis-pill blue">Số đến: CV-2026/084</span>
+                    </div>
+                    <span class="amis-pill red">Hạn phúc đáp: 26/12 · 16:00</span>
                   </div>
-                </div>
 
-                <div class="vt-box" data-focus="vt-2">
-                  <b>Bút phê của Ban Giám đốc (VP Hà Nội)</b>
-                  <div class="vt-note">“Giao Ban Đầu tư chủ trì phối hợp Ban QL Trạm XLNT rà soát hồ sơ, dự thảo văn bản phúc đáp trước 16h00 ngày 26/12.”</div>
-                </div>
-              </div>
+                  <div class="vt-body">
+                    <div class="vt-card" data-focus="vt-1">
+                      <div class="vt-doc-h">
+                        <b>Công văn số 84/BQLKCN-MT</b>
+                        <span class="amis-pill green">Đã đóng dấu đến</span>
+                      </div>
+                      <div class="vt-kv">
+                        <span>Cơ quan gửi</span><strong>Ban Quản lý các KCN tỉnh Bắc Giang</strong>
+                        <span>Trích yếu</span><strong>V/v rà soát hồ sơ bảo vệ môi trường &amp; quan trắc KCN Việt Hàn Q4/2026</strong>
+                        <span>Nơi tiếp nhận</span><strong>Ban Hành chính (VP Bắc Ninh) · 23/12 09:05</strong>
+                        <span>Mức độ khẩn</span><strong style="color:#dc2626">Khẩn · Cần phúc đáp trong 3 ngày</strong>
+                        <span>Tệp văn bản</span><strong><span class="qt-file">📄 CV84_BQLKCN_MT.pdf (1,4 MB)</span></strong>
+                      </div>
+                    </div>
 
-              <div class="vt-flow">
-                <div class="vt-chip" data-focus="vt-3">
-                  <b>3. Chuyển xử lý tức thì (2 Văn phòng)</b>
-                  <span>Tự động tạo việc &amp; nhắc hạn cho Ban Đầu tư (VP HN) + Ban QL Trạm XLNT (VP Bắc Ninh).</span>
-                </div>
-                <div class="vt-chip" data-focus="vt-4">
-                  <b>4. Lưu trữ &amp; Tra cứu trong 5 giây</b>
-                  <span>Gắn liền công văn đến ↔ dự thảo ↔ công văn đi phúc đáp. Kiểm toán/thanh tra mở ra đủ 100%.</span>
+                    <div class="vt-right">
+                      <div class="vt-butphe" data-focus="vt-2">
+                        <b>✍ Bút phê của Ban Giám đốc (VP Hà Nội)</b>
+                        <p>“Giao Ban Đầu tư chủ trì phối hợp Ban QL Trạm XLNT rà soát số liệu quan trắc Q4, dự thảo công văn phúc đáp trình ký trước 16:00 ngày 26/12/2026.”</p>
+                        <small>Chỉ đạo từ xa trên mobile · 23/12/2026 lúc 09:22</small>
+                      </div>
+
+                      <div class="vt-route" data-focus="vt-3">
+                        <b>Phân luồng xử lý tức thì (2 Văn phòng)</b>
+                        <div class="vt-route-row"><span><strong>Ban Đầu tư</strong> (VP Hà Nội)</span><span class="amis-pill blue">Chủ trì dự thảo</span></div>
+                        <div class="vt-route-row"><span><strong>Ban QL Trạm XLNT</strong> (VP Bắc Ninh)</span><span class="amis-pill amber">Phối hợp số liệu</span></div>
+                      </div>
+
+                      <div class="vt-archive" data-focus="vt-4">
+                        <b>✓ Liên kết hồ sơ &amp; Tra cứu trong 5 giây</b>
+                        <span>CV đến #084 → Việc liên phòng → Dự thảo → CV đi phúc đáp (đủ 100% hồ sơ thanh tra/kiểm toán).</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <button class="hs-pin" type="button" data-step="0" style="left:28%;top:46%;" aria-label="Điểm 1">1</button>
+                  <button class="hs-pin" type="button" data-step="1" style="left:76%;top:28%;" aria-label="Điểm 2">2</button>
+                  <button class="hs-pin" type="button" data-step="2" style="left:76%;top:62%;" aria-label="Điểm 3">3</button>
+                  <button class="hs-pin" type="button" data-step="3" style="left:76%;top:86%;" aria-label="Điểm 4">4</button>
                 </div>
               </div>
             </div>
@@ -857,106 +1000,415 @@
           <div class="demo-panel">
             <div class="demo-ctrl"><span>4 bước công văn</span><button class="demo-reset" type="button">Toàn cảnh</button></div>
             <button class="d-step" type="button" data-target="vt-1" data-note="Ban Hành chính scan &amp; vào sổ công văn đến trong 1 phút, tự động đánh số đến và gửi thông báo tới Ban Giám đốc.">
-              <strong>1. Vào sổ công văn đến điện tử</strong>
-              <small>Không còn thất lạc giấy tờ giữa VP Hà Nội và VP Việt Hàn.</small>
+              <div class="d-step-head"><span class="d-step-num">01</span><strong>Vào sổ công văn đến điện tử</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Không còn thất lạc giấy tờ giữa VP Hà Nội và VP Việt Hàn — tự động đánh số đến &amp; lưu file scan.</small></div>
             </button>
             <button class="d-step" type="button" data-target="vt-2" data-note="Giám đốc ghi bút phê trực tiếp trên điện thoại dù đang ở văn phòng khác hay đi công tác.">
-              <strong>2. Trình Giám đốc bút phê từ xa</strong>
-              <small>Lưu trọn lịch sử chỉ đạo rõ ràng, không cần gọi điện dặn miệng.</small>
+              <div class="d-step-head"><span class="d-step-num">02</span><strong>Trình Giám đốc bút phê từ xa</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Lưu trọn lịch sử chỉ đạo rõ ràng từng dòng, không cần gọi điện dặn miệng dễ sót ý.</small></div>
             </button>
             <button class="d-step" type="button" data-target="vt-3" data-note="Tự động chuyển công văn kèm hạn phúc đáp tới đúng Ban chuyên môn xử lý ở cả 2 văn phòng.">
-              <strong>3. Phân luồng &amp; nhắc hạn phúc đáp</strong>
-              <small>Cảnh báo tự động trước hạn để không bao giờ trễ hạn cơ quan Nhà nước.</small>
+              <div class="d-step-head"><span class="d-step-num">03</span><strong>Phân luồng &amp; nhắc hạn phúc đáp</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Cảnh báo tự động trước hạn để không bao giờ trễ hạn phúc đáp cơ quan Nhà nước.</small></div>
             </button>
             <button class="d-step" type="button" data-target="vt-4" data-note="Tìm lại bất kỳ công văn nào của KCN Việt Hàn hay CCN Tăng Tiến trong 5 giây theo số hiệu, trích yếu hoặc dự án.">
-              <strong>4. Tra cứu toàn bộ hồ sơ trong 5 giây</strong>
-              <small>Liên kết chặt chẽ Công văn đến ↔ Văn bản đi trả lời.</small>
+              <div class="d-step-head"><span class="d-step-num">04</span><strong>Tra cứu toàn bộ hồ sơ trong 5 giây</strong><span class="d-step-chev">▾</span></div>
+              <div class="d-step-body"><small>Liên kết chặt chẽ Công văn đến ↔ Dự thảo ↔ Văn bản đi trả lời — kiểm toán mở ra đủ 100%.</small></div>
             </button>
+            <p class="demo-hint">💡 Mẹo: Bấm trực tiếp vào khung màn hình hoặc nút <strong>Soi chi tiết</strong> để phóng to toàn màn hình siêu nét.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 13 -->
+    <!-- 13 · TRỢ LÝ AI MISA AVA (BEFORE vs. AFTER + TYPING EFFECT) -->
     <section id="ai-ava" class="board dark" data-ch="c5">
       <div class="wrap">
         <p class="eyebrow rv"><span class="eb-n">13</span><span>Phần 04 · Trợ lý AI MISA AVA</span><span class="eb-sep">›</span><span>AI cần dữ liệu thật</span></p>
         <h2 class="rv">AI làm phần tổng hợp, <span class="g">Ban lãnh đạo giữ quyền quyết định</span></h2>
-        <div class="step-slot rv">
-          <span>Sẽ dựng hiệu ứng Typing Effect so sánh câu trả lời "Trước" vs. "Sau" của Trợ lý AI MISA AVA ở <strong>Bước 5</strong>.</span>
-          <span class="step-badge">Bước 5</span>
+        <p class="lead rv">Khi dữ liệu 9 khu dự án, phê duyệt và công văn nằm tập trung trên MISA AMIS, Trợ lý AI <strong>MISA AVA</strong> trở thành thư ký số 24/7 của Giám đốc. Bấm 4 tình huống thật bên dưới:</p>
+
+        <div class="ai-tabs rv" id="aiTabs">
+          <button class="ai-tab on" type="button">1. Hỏi tiến độ khi đi công tác</button>
+          <button class="ai-tab" type="button">2. Tóm tắt công văn trước bút phê</button>
+          <button class="ai-tab" type="button">3. Gợi ý tách việc dự án mới</button>
+          <button class="ai-tab" type="button">4. Báo cáo giao ban thứ Hai</button>
+        </div>
+
+        <div class="ai-prompt-bar rv">
+          <b>Giám đốc hỏi</b>
+          <span id="aiQuestion">Đang tải tình huống...</span>
+        </div>
+
+        <div class="ai-compare rv">
+          <div class="ai-panel before">
+            <div class="ai-panel-h">
+              <div><strong>AI khi dữ liệu rời rạc</strong><small>Zalo &amp; Excel thủ công</small></div>
+              <span class="ai-tag-bad">Mù dữ liệu</span>
+            </div>
+            <div class="ai-before-body" id="aiBefore"></div>
+          </div>
+
+          <div class="ai-panel after">
+            <div class="ai-panel-h">
+              <div class="ai-ava-id">
+                <img src="assets/images/misa-ava.png" alt="Trợ lý AI MISA AVA">
+                <div><strong>Trợ lý AI MISA AVA</strong><small>Truy xuất dữ liệu thật MISA AMIS trong 3 giây</small></div>
+              </div>
+              <span class="ai-tag-ok">⚡ Dữ liệu sạch 100%</span>
+            </div>
+            <div class="ai-after-body" id="aiAfter"></div>
+          </div>
+        </div>
+
+        <div class="ai-pillars rv">
+          <article class="ai-pillar">
+            <h3>Dữ liệu sạch → AI mới giỏi</h3>
+            <p>Nếu công việc vẫn trôi trên Zalo/Excel, không một AI nào đọc được. Đưa 9 dự án lên MISA AMIS là nền móng để khai thác AI thực chất.</p>
+          </article>
+          <article class="ai-pillar">
+            <h3>Phân quyền bảo mật tuyệt đối</h3>
+            <p>MISA AVA chỉ truy xuất đúng phạm vi quyền của người hỏi — nhân sự không thể xem thông tin tài chính hay hợp đồng mật của Ban Giám đốc.</p>
+          </article>
+          <article class="ai-pillar">
+            <h3>Lộ trình AI 2026 → 2028</h3>
+            <p>2026: Tra cứu tiến độ, tóm tắt công văn &amp; đề xuất → 2027–2028: Mở rộng phân tích chi phí dự án và dự báo dòng tiền khi nối Kế toán &amp; HRM.</p>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- 14 -->
+    <!-- 14 · SO SÁNH MISA AMIS vs. BASE.VN -->
     <section id="so-sanh-base" class="board white" data-ch="c5">
       <div class="wrap">
         <p class="eyebrow rv"><span class="eb-n">14</span><span>Phần 04 · Đối chiếu giải pháp</span><span class="eb-sep">›</span><span>MISA AMIS vs. Base.vn</span></p>
         <h2 class="rv">So sánh MISA AMIS và Base.vn trên <span class="g">đúng bài toán của FUJI Phúc Long</span></h2>
-        <div class="step-slot rv">
-          <span>Sẽ hoàn thiện bảng so sánh khách quan giữ thế cửa trên (Văn thư, Kế toán hợp nhất, Tổng chi phí) ở <strong>Bước 5</strong>.</span>
-          <span class="step-badge">Bước 5</span>
+        <p class="lead rv">Cả hai đều là nền tảng uy tín tại Việt Nam. Đối chiếu khách quan 5 tiêu chí cốt lõi giúp Ban Lãnh đạo FUJI chọn đúng nền tảng phù hợp đặc thù BĐS Công nghiệp:</p>
+
+        <div class="exec-table-wrap rv">
+          <table class="exec-table">
+            <thead>
+              <tr>
+                <th style="width:22%">Tiêu chí đánh giá</th>
+                <th class="misa-col" style="width:39%">MISA AMIS (Văn phòng số + Văn thư)</th>
+                <th style="width:39%">Base.vn (Work / Workflow)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Quản lý Công văn đến – đi (Văn thư)</strong></td>
+                <td><span class="tag-sol">Có phân hệ chuyên biệt</span><br><strong>AMIS Văn thư</strong> thiết kế đúng chuẩn sổ công văn đến/đi, bút phê lãnh đạo, lưu trữ cơ quan Nhà nước (Ban QL KCN, UBND, Sở TN&amp;MT, PCCC).</td>
+                <td>Không có phân hệ Văn thư chuyên sâu theo chuẩn hành chính Việt Nam; thường phải cấu hình vòng qua Base Request/Office.</td>
+              </tr>
+              <tr>
+                <td><strong>Ký số điện tử hợp pháp</strong></td>
+                <td><span class="tag-sol">Tích hợp sẵn trong gói</span><br><strong>AMIS WeSign</strong> đi kèm sẵn 100 tài liệu điện tử, ký trực tiếp ngay trên luồng duyệt đề xuất &amp; hợp đồng.</td>
+                <td>Cần mua/tích hợp thêm dịch vụ ký số bên thứ ba hoặc gói mở rộng riêng.</td>
+              </tr>
+              <tr>
+                <td><strong>Mở rộng Kế toán – Tài chính – Nhân sự</strong></td>
+                <td><span class="tag-sol">Hợp nhất 1 nhà cung cấp</span><br>Nối liền mạch sang <strong>AMIS Kế toán, Hóa đơn điện tử, AMIS HRM</strong> (chấm công, lương, BHXH) trên duy nhất 1 tài khoản.</td>
+                <td>Mạnh về công việc/quy trình nhưng <strong>không có phần mềm Kế toán/Thuế/HĐĐT lõi</strong> — mở rộng vẫn phải tích hợp phần mềm kế toán bên ngoài.</td>
+              </tr>
+              <tr>
+                <td><strong>Trợ lý AI &amp; Kiểm soát Mobile</strong></td>
+                <td>Trợ lý <strong>MISA AVA</strong> tích hợp trực tiếp trong bộ ứng dụng AMIS: tra cứu tiến độ, tóm tắt văn bản và tạo kế hoạch ngay trên điện thoại.</td>
+                <td>Có định hướng Base AI / Agentic Workflow mạnh về tự động hóa bước quy trình, chi phí gói AI &amp; triển khai thường ở phân khúc cao hơn.</td>
+              </tr>
+              <tr class="hi">
+                <td><strong>Tổng chi phí (60 user) &amp; Đào tạo 1-1</strong></td>
+                <td><strong>Tối ưu &amp; minh bạch (Không VAT):</strong> Chỉ từ <strong>~3,99 triệu/tháng</strong> (gói 2 năm CK 15%), bao gồm <strong>03 ngày chuyên viên MISA đào tạo 1-1 trực tiếp</strong>.</td>
+                <td>Chi phí bản quyền theo đầu người dùng + phí triển khai/tư vấn cho quy mô 60 user thường cao hơn đáng kể ở năm đầu tiên.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="verdict-bar rv">
+          <strong>Góc nhìn chốt chọn cho FUJI Phúc Long:</strong> Nếu chỉ cần công cụ giao việc thuần túy, nhiều nền tảng đều làm được. Nhưng với bài toán đặc thù <strong>sổ công văn 2 văn phòng Hà Nội ↔ Bắc Ninh + ký số WeSign + lộ trình nối thẳng Kế toán &amp; HRM</strong> trong 2–3 năm tới, <strong>MISA AMIS</strong> giúp FUJI đi 1 lần là chuẩn bền vững 5–10 năm mà không tốn chi phí đập đi làm lại.
         </div>
       </div>
     </section>
 
-    <!-- 15 -->
+    <!-- 15 · LỘ TRÌNH 05 BƯỚC TRIỂN KHAI 30 NGÀY (CAROUSEL) -->
     <section id="trien-khai" class="board light" data-ch="c6">
       <div class="wrap">
         <p class="eyebrow rv"><span class="eb-n">15</span><span>Phần 05 · Lộ trình triển khai</span><span class="eb-sep">›</span><span>30 ngày Go-live</span></p>
         <h2 class="rv">05 bước đưa FUJI Phúc Long vận hành thật <span class="g">trong 30 ngày</span></h2>
-        <div class="step-slot rv">
-          <span>Sẽ dựng Carousel 5 bước phóng to thẻ giữa + thanh tiến độ (10 Pioneer + 3 ngày đào tạo 1-1) ở <strong>Bước 5</strong>.</span>
-          <span class="step-badge">Bước 5</span>
+        <p class="lead rv">Giải quyết triệt để nỗi lo <em>“mua về nhân viên ngại dùng, lại quay về Zalo”</em> bằng mô hình <strong>10 Quản lý nòng cốt (Pioneer)</strong> + <strong>03 ngày đào tạo 1-1 trực tiếp</strong>.</p>
+
+        <div class="rm-controls rv">
+          <div class="rm-steps-nav">
+            <button class="rm-pill on" type="button">Bước 1 · Tuần 1</button>
+            <button class="rm-pill" type="button">Bước 2 · Tuần 2</button>
+            <button class="rm-pill" type="button">Bước 3 · Ngày ĐT 1</button>
+            <button class="rm-pill" type="button">Bước 4 · Ngày ĐT 2–3</button>
+            <button class="rm-pill" type="button">Bước 5 · Tuần 4</button>
+          </div>
+          <div class="rm-arrows">
+            <button class="rm-arr" id="rmPrev" type="button" aria-label="Bước trước">‹</button>
+            <button class="rm-arr" id="rmNext" type="button" aria-label="Bước tiếp">›</button>
+          </div>
         </div>
+
+        <div class="rm-track rv">
+          <article class="rm-card on">
+            <span class="rm-wk">Bước 01 · Tuần 1</span>
+            <h3>Kick-off &amp; Dựng khung 9 dự án</h3>
+            <p>Khởi tạo cơ cấu 8 bộ phận, phân quyền 60 user VP Hà Nội ↔ VP Bắc Ninh, dựng sẵn không gian 9 khu dự án và sổ công văn mẫu.</p>
+            <span class="rm-out">✓ Sẵn sàng không gian thật FUJI</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 02 · Tuần 2</span>
+            <h3>Số hóa 3 luồng phê duyệt lõi</h3>
+            <p>Cấu hình hoàn chỉnh Tạm ứng/Thanh toán, Mua sắm vật tư rẽ nhánh hạn mức (&gt; 50tr), Duyệt báo giá/HĐ và ký số WeSign cho BGĐ.</p>
+            <span class="rm-out">✓ 100% đúng quy chế tài chính</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 03 · Đào tạo Ngày 1</span>
+            <h3>BGĐ &amp; 10 Pioneer nòng cốt</h3>
+            <p>Chuyên viên MISA đào tạo 1-1 trực tiếp cho Ban Giám đốc và 10 Quản lý giao việc: giao việc cha–con, duyệt mobile &amp; đọc Dashboard.</p>
+            <span class="rm-out">✓ 100% Quản lý làm chủ hệ thống</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 04 · Đào tạo Ngày 2–3</span>
+            <h3>8 Bộ phận chạy trên việc thật</h3>
+            <p>Ngày 2: 8 Ban chuyên môn thực hành trên đầu việc đang chạy. Ngày 3: Ban Hành chính &amp; Tài chính chạy thật Văn thư và Quy trình.</p>
+            <span class="rm-out">✓ Nhân sự thao tác mượt trong ngày</span>
+          </article>
+          <article class="rm-card">
+            <span class="rm-wk">Bước 05 · Tuần 4</span>
+            <h3>Go-live &amp; Quy ước “Ngưng Zalo”</h3>
+            <p>Chính thức vận hành toàn công ty 60–65 NS: việc không tạo trên AMIS = chưa giao; đề xuất không chạy AMIS = chưa duyệt. CSKH hỗ trợ trong ngày.</p>
+            <span class="rm-out">✓ Go-live 100% sau 30 ngày</span>
+          </article>
+        </div>
+
+        <div class="rm-prog-bar rv"><div class="rm-prog-fill" id="rmProgFill"></div></div>
       </div>
     </section>
 
-    <!-- 16 -->
+    <!-- 16 · BAN TRIỂN KHAI DỰ ÁN 2 PHÍA -->
     <section id="ban-trien-khai" class="board white" data-ch="c6">
       <div class="wrap">
         <p class="eyebrow rv"><span class="eb-n">16</span><span>Phần 05 · Tổ chức dự án</span><span class="eb-sep">›</span><span>Ban triển khai 2 bên</span></p>
         <h2 class="rv">Ban triển khai dự án: <span class="g">MISA AMIS × FUJI Phúc Long</span></h2>
-        <div class="step-slot rv">
-          <span>Sẽ dựng 2 cột đối xứng gắn Logo + ảnh đội ngũ chính chủ `misa-team.webp` và cơ cấu Ban dự án FUJI ở <strong>Bước 5</strong>.</span>
-          <span class="step-badge">Bước 5</span>
+        <p class="lead rv">Phân vai rõ ràng ngay từ ngày đầu để dự án về đích đúng hẹn 30 ngày — MISA chịu trách nhiệm kỹ thuật &amp; đào tạo, FUJI chốt quy ước vận hành.</p>
+
+        <div class="team-grid rv">
+          <div class="team-col misa">
+            <div class="team-head">
+              <img src="assets/logos/misa-color.webp" alt="MISA AMIS">
+              <span>Đội ngũ đồng hành MISA</span>
+            </div>
+            <img class="team-photo" src="assets/images/misa-team.webp" alt="Đội ngũ triển khai MISA AMIS">
+            <div class="team-role">
+              <b>Account Manager (AM) phụ trách tổng thể</b>
+              <span>Điều phối tiến độ dự án, đảm bảo quyền lợi gói bản quyền và lộ trình mở rộng Giai đoạn 2.</span>
+            </div>
+            <div class="team-role">
+              <b>Chuyên viên đào tạo 1-1 trực tiếp (03 ngày)</b>
+              <span>Đến làm việc trực tiếp cùng Ban Lãnh đạo &amp; 8 bộ phận trên đúng dữ liệu 9 dự án thực tế của FUJI.</span>
+            </div>
+            <div class="team-role">
+              <b>Nhân viên CSKH riêng suốt vòng đời sử dụng</b>
+              <span>Hỗ trợ xử lý vướng mắc trong ngày qua nhóm hỗ trợ chuyên biệt cho FUJI Phúc Long.</span>
+            </div>
+          </div>
+
+          <div class="team-col fuji">
+            <div class="team-head">
+              <img src="assets/logos/fuji-color.webp" alt="FUJI Phúc Long">
+              <span>Ban dự án FUJI Phúc Long</span>
+            </div>
+            <div class="team-role">
+              <b>Ban Giám đốc (Nhà bảo trợ dự án)</b>
+              <span>Ban hành quy ước “Ngưng giao việc &amp; duyệt chi qua Zalo”, trực tiếp duyệt phiếu &amp; xem Dashboard trên mobile để tạo gương cho toàn công ty.</span>
+            </div>
+            <div class="team-role">
+              <b>01 Đầu mối Ban Hành chính / PM dự án</b>
+              <span>Tổng hợp danh sách 60 user, cơ cấu 2 văn phòng (Hà Nội ↔ Bắc Ninh), điều phối lịch đào tạo 3 ngày và quản trị sổ công văn mẫu.</span>
+            </div>
+            <div class="team-role">
+              <b>10 Quản lý bộ phận (Nhóm Pioneer nòng cốt)</b>
+              <span>Trưởng/Phó các Ban chuyên môn tiên phong giao việc và đôn đốc nhân sự cập nhật tiến độ thực tế trên AMIS Công việc mỗi ngày.</span>
+            </div>
+            <div class="honest-bar" style="margin-top:auto">
+              <strong>Nguyên tắc thành công:</strong> 10 Quản lý dùng thật trong 7 ngày đầu → 60–65 nhân sự tự động đi vào nề nếp mà không cần thúc ép.
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 17 -->
+    <!-- 17 · BẢN ĐỒ 64 QUY TRÌNH THỰC TẾ FUJI -->
     <section id="danh-muc-qt" class="board light" data-ch="c6">
       <div class="wrap">
         <p class="eyebrow rv"><span class="eb-n">17</span><span>Phần 05 · Phạm vi nghiệp vụ</span><span class="eb-sep">›</span><span>64 quy trình thực tế</span></p>
         <h2 class="rv">Phân lộ trình rõ ràng — <span class="g">Không bỏ sót nghiệp vụ nào của FUJI</span></h2>
-        <div class="step-slot rv">
-          <span>Sẽ gắn bảng tương tác lọc 64 quy trình thực tế theo GĐ 1 (Văn phòng số) và GĐ 2 (HRM/CRM/Kế toán) ở <strong>Bước 5</strong>.</span>
-          <span class="step-badge">Bước 5</span>
+        <p class="lead rv">Toàn bộ 64 quy trình thực tế từ hồ sơ nghiệp vụ của FUJI Phúc Long được ánh xạ minh bạch theo 2 giai đoạn để Ban Lãnh đạo dễ kiểm soát.</p>
+
+        <div class="filter-bar rv">
+          <div class="filter-btns">
+            <button class="f-btn on" type="button" data-proc-filter="all">Tất cả (8 nhóm bộ phận)</button>
+            <button class="f-btn" type="button" data-proc-filter="gd1">Giai đoạn 1 — Triển khai ngay</button>
+            <button class="f-btn" type="button" data-proc-filter="gd2">Giai đoạn 2 — Mở rộng 2027–2028</button>
+          </div>
+          <span class="f-count" id="procCount">8/8 nhóm · 64 quy trình</span>
+        </div>
+
+        <div class="exec-table-wrap rv">
+          <table class="exec-table" id="procTable">
+            <thead>
+              <tr>
+                <th style="width:22%">Bộ phận chủ trì</th>
+                <th style="width:45%">Nhóm quy trình / nghiệp vụ tiêu biểu của FUJI</th>
+                <th class="misa-col" style="width:20%">Phân hệ MISA AMIS</th>
+                <th class="ctr" style="width:13%">Giai đoạn</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-gd="gd1">
+                <td><strong>Toàn công ty &amp; BGĐ</strong></td>
+                <td>Giao việc 9 khu dự án (KCN, CCN, NOXH, Luxshare), kế hoạch tuần/tháng, Dashboard BGĐ, tờ trình xin ý kiến, lịch họp &amp; biên bản họp</td>
+                <td>AMIS Công việc, Quy trình, (Phòng họp*)</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>Ban Tài chính – Kế toán</strong></td>
+                <td>Đề xuất dự trù/tạm ứng, đề nghị thanh toán hóa đơn, hoàn ứng, tạm ứng/thanh toán &amp; quyết toán nhà thầu</td>
+                <td>AMIS Quy trình + WeSign</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>Ban Hành chính &amp; VP</strong></td>
+                <td>Quản lý văn bản đến (Ban QL KCN, Sở TN&amp;MT, PCCC, UBND), phát hành văn bản đi, văn bản nội bộ, con dấu, điều phối xe công tác, mua VPP</td>
+                <td>AMIS Văn thư + AMIS Quy trình</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>Ban Đầu tư &amp; Xây dựng</strong></td>
+                <td>Kế hoạch &amp; tiến độ thi công (CCN Tăng Tiến, NOXH Nội Hoàng), lựa chọn nhà thầu, duyệt báo giá/HĐ, nghiệm thu hạng mục/PCCC, hồ sơ dự án</td>
+                <td>AMIS Công việc + Quy trình + WeSign</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd1">
+                <td><strong>QL Hạ tầng &amp; Trạm XLNT</strong></td>
+                <td>Quy trình mua sắm vật tư hóa chất (rẽ nhánh có/không HĐ), đề nghị cấp vật tư, tiếp nhận &amp; xử lý sự cố hạ tầng/trạm XLNT, nhật ký vận hành</td>
+                <td>AMIS Quy trình + AMIS Công việc</td>
+                <td class="ctr"><span class="tag-sol">GĐ 1 (Ngay)</span></td>
+              </tr>
+              <tr data-gd="gd2">
+                <td><strong>Hành chính – Nhân sự</strong></td>
+                <td>Hồ sơ 60–65 NS, HĐLĐ, đơn nghỉ phép, chấm công mobile hiện trường, xếp ca trực Trạm XLNT/bảo vệ, tính lương, BHXH, thuế TNCN, tuyển dụng</td>
+                <td>Bộ giải pháp AMIS HRM</td>
+                <td class="ctr"><span class="tag-g2">GĐ 2 (2027)</span></td>
+              </tr>
+              <tr data-gd="gd2">
+                <td><strong>Ban Khách hàng</strong></td>
+                <td>Danh mục nhà đầu tư/khách thuê, lịch sử làm việc, quy trình HĐ thuê đất/nhà xưởng, bàn giao mặt bằng, tiếp nhận phản ánh khách thuê</td>
+                <td>AMIS CRM</td>
+                <td class="ctr"><span class="tag-g2">GĐ 2 (2027)</span></td>
+              </tr>
+              <tr data-gd="gd2">
+                <td><strong>Tài chính &amp; Hạ tầng (Chuyên sâu)</strong></td>
+                <td>Theo dõi thu phí hạ tầng/XLNT hạch toán tự động, quản lý tài sản hạ tầng theo khu, kiểm kê tồn kho vật tư kế toán</td>
+                <td>AMIS Kế toán &amp; Tài sản</td>
+                <td class="ctr"><span class="tag-g2">GĐ 2 (2027–28)</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="note-box rv">
+          <strong>Lưu ý thông minh:</strong> Nếu FUJI chọn <strong>Phương án 2 (Văn phòng số Professional 60 user)</strong> ở trang sau, nghiệp vụ <em>Lịch họp giao ban tuần, đặt phòng họp &amp; chuyển biên bản họp thành đầu việc</em> (quy trình B4 &amp; B22) sẽ được đáp ứng trọn vẹn ngay trong Giai đoạn 1 nhờ phân hệ <strong>AMIS Phòng họp</strong> đi kèm.
         </div>
       </div>
     </section>
 
-    <!-- 18 -->
+    <!-- 18 · PHƯƠNG ÁN ĐẦU TƯ (KHÔNG VAT · CK 15% TỪ 2 NĂM) -->
     <section id="dau-tu" class="board white" data-ch="c7">
       <div class="wrap">
-        <p class="eyebrow rv"><span class="eb-n">18</span><span>Phần 06 · Phương án đầu tư</span><span class="eb-sep">›</span><span>Minh bạch · Không VAT</span></p>
-        <h2 class="rv">Chi phí minh bạch (Không VAT) — <span class="g">Ưu đãi chiết khấu gói nhiều năm</span></h2>
-        <div class="step-slot rv">
-          <span>Sẽ đưa 2 Phương án báo giá chuẩn FUJI + so sánh gói 1–2–3 năm (số nhảy &amp; đếm lùi đơn giá/tháng) ở <strong>Bước 5</strong>.</span>
-          <span class="step-badge">Bước 5</span>
+        <p class="eyebrow rv"><span class="eb-n">18</span><span>Phần 06 · Phương án đầu tư</span><span class="eb-sep">›</span><span>Minh bạch · Không VAT · Hiệu lực trước 25/12/2026</span></p>
+        <h2 class="rv">Chi phí minh bạch (Không VAT) — <span class="g">Chiết khấu 15% từ gói 2 năm</span></h2>
+
+        <div class="price-switch rv">
+          <button class="p-opt" type="button" data-plan="0">
+            <strong>Phương án 1 · Standard 60u + Văn thư 20u</strong>
+            <small>Theo cấu hình yêu cầu · 49.800.000 VNĐ/năm + Đào tạo 1-1</small>
+          </button>
+          <button class="p-opt on" type="button" data-plan="1">
+            <strong>Phương án 2 · Professional 60u (★ Tối ưu nhất)</strong>
+            <small>Chỉ chênh 40.800 VNĐ/tháng · Mở khóa Văn thư 60u + AMIS Phòng họp</small>
+          </button>
         </div>
+
+        <p class="lead rv" id="planDesc" style="margin-bottom:14px;font-size:14.5px;max-width:none"></p>
+
+        <div class="anchor-strip rv" id="planAnchor"></div>
+
+        <div class="tier-grid rv" id="tierGrid"></div>
+
+        <div class="exec-table-wrap rv">
+          <table class="exec-table">
+            <thead>
+              <tr>
+                <th>Gói đầu tư</th>
+                <th>Thời gian sử dụng</th>
+                <th class="num">Tổng cộng</th>
+                <th class="num">Ưu đãi (CK 15%)</th>
+                <th class="num misa-col">Tổng thanh toán (Không VAT)</th>
+                <th class="num">Chi phí / tháng</th>
+              </tr>
+            </thead>
+            <tbody id="planTableBody"></tbody>
+          </table>
+        </div>
+
+        <div class="note-box rv" id="planNote"></div>
       </div>
     </section>
 
-    <!-- 19 -->
+    <!-- 19 · TRANG CẢM ƠN & CHỐT LỊCH TRIỂN KHAI -->
     <section id="cam-on" class="board dark" data-ch="c7">
-      <div class="wrap">
-        <p class="eyebrow rv"><span class="eb-n">19</span><span>Trân trọng cảm ơn</span></p>
-        <h2 class="rv">30 ngày chuyển FUJI Phúc Long sang <span class="g">Văn phòng số hợp nhất</span></h2>
-        <div class="step-slot rv">
-          <span>Sẽ hoàn thiện Co-branding 2 logo FUJI × MISA, hiệu ứng ánh sáng nền &amp; nút hành động chốt lịch triển khai ở <strong>Bước 5</strong>.</span>
-          <span class="step-badge">Bước 5</span>
+      <div class="wrap fin-wrap">
+        <div class="fin-logos rv">
+          <img src="assets/logos/fuji-badge.webp" alt="FUJI Phúc Long">
+          <span>×</span>
+          <img src="assets/logos/misa-white.webp" alt="MISA AMIS">
+        </div>
+
+        <p class="eyebrow rv" style="justify-content:center"><span class="eb-n">19</span><span>Đúc kết &amp; Đề xuất bước tiếp theo</span></p>
+        <h2 class="rv">30 ngày chuyển FUJI Phúc Long từ <span class="g">Zalo rời rạc</span> sang <span class="g">Văn phòng số hợp nhất</span></h2>
+        <p class="lead rv" style="margin:0 auto 20px">Mọi đầu việc 9 khu dự án minh bạch trên 1 màn hình điện thoại Giám đốc · Phê duyệt tạm ứng, mua sắm &amp; hợp đồng không chờ giấy · Công văn Hà Nội ↔ Bắc Ninh lưu vết tập trung.</p>
+
+        <div class="fin-steps rv">
+          <article class="fin-card">
+            <i>BƯỚC 01</i>
+            <h3>Chốt phương án &amp; ký HĐ</h3>
+            <p>Trước ngày <strong>25/12/2026</strong> để áp dụng trọn vẹn ưu đãi <strong>CK 15%</strong> + tặng thêm 1–2 tháng sử dụng và giữ lịch chuyên viên đào tạo 1-1.</p>
+          </article>
+          <article class="fin-card">
+            <i>BƯỚC 02</i>
+            <h3>Kick-off &amp; 3 ngày đào tạo</h3>
+            <p>Chuyên viên MISA làm việc trực tiếp cùng 10 Quản lý nòng cốt &amp; 8 bộ phận trên đúng dữ liệu 9 dự án thực tế của FUJI.</p>
+          </article>
+          <article class="fin-card">
+            <i>BƯỚC 03</i>
+            <h3>Go-live &amp; Đồng hành</h3>
+            <p>Vận hành đồng bộ 60–65 nhân sự, có nhân viên CSKH riêng đồng hành suốt quá trình sử dụng và mở rộng Giai đoạn 2.</p>
+          </article>
+        </div>
+
+        <div class="fin-cta rv">
+          <a class="btn-pri" href="#dau-tu">Xem lại Phương án đầu tư (Trang 18)</a>
+          <a class="btn-sec" href="#bia">↑ Về Trang bìa đầu đề án</a>
+        </div>
+
+        <div class="fin-org rv">
+          <strong>CÔNG TY CỔ PHẦN MISA — VĂN PHÒNG ĐẠI DIỆN TP HÀ NỘI</strong>
+          <small>Tầng 9, tòa nhà Technosoft, phố Duy Tân, P. Dịch Vọng Hậu, Q. Cầu Giấy, Hà Nội · MST: 0101243150</small>
+          <p>Trân trọng cảm ơn Ban Lãnh đạo Công ty TNHH Phát triển FUJI Phúc Long!</p>
         </div>
       </div>
     </section>
@@ -976,8 +1428,26 @@
     </div>
   </div>
 
+  <!-- LIGHTBOX SOI CHI TIẾT GIAO DIỆN AMIS (TRANG 10–11) -->
+  <div id="demoLightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="lb-bar">
+      <span id="lbTitle" class="lb-title">Soi chi tiết giao diện MISA AMIS</span>
+      <div class="lb-tools">
+        <button class="lb-btn on" type="button" data-lb-zoom="1">1× Vừa màn</button>
+        <button class="lb-btn" type="button" data-lb-zoom="1.5">1.5× Phóng to</button>
+        <button class="lb-btn" type="button" data-lb-zoom="2">2× Soi chi tiết</button>
+        <button class="lb-close" type="button" aria-label="Đóng">×</button>
+      </div>
+    </div>
+    <div class="lb-stage">
+      <img id="lbImg" src="" alt="Giao diện MISA AMIS toàn màn hình">
+    </div>
+  </div>
+
   <script src="js/nav.js"></script>
   <script src="js/sections.js"></script>
   <script src="js/demos.js"></script>
+  <script src="js/closing.js"></script>
+  <script src="js/coach.js"></script>
 </body>
 </html>

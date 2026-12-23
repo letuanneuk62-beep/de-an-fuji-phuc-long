@@ -410,7 +410,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .board {
   position: relative;
   min-height: 100svh;
-  padding: calc(var(--top) + 42px) var(--pad) 92px;
+  padding: calc(var(--top) + 38px) max(var(--pad), 86px) 88px var(--pad);
   display: flex;
   flex-direction: column;
   justify-content: center;
