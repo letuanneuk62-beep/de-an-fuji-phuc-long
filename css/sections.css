@@ -1,0 +1,581 @@
+/* ==========================================================================
+   SECTIONS.CSS — Style chuyên biệt (Hybrid: Linear + McKinsey + Apple Bento)
+   ========================================================================== */
+
+/* ---------- NỀN TỐI TĨNH SANG TRỌNG (Bỏ hạt bay, giữ chiều sâu tinh tế) ---------- */
+.bg-subtle {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(600px 420px at 85% 18%, rgba(37, 99, 235, 0.2), transparent 70%),
+    radial-gradient(500px 360px at 12% 85%, rgba(56, 189, 248, 0.1), transparent 70%);
+}
+
+/* ---------- TRANG 01: BÌA CO-BRANDING + MINI-DASHBOARD 9 DỰ ÁN FUJI ---------- */
+.notch-in {
+  display: inline-flex;
+  align-items: center;
+  gap: clamp(12px, 1.8vw, 22px);
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.97);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  margin-bottom: 22px;
+}
+.notch-in img { width: auto; object-fit: contain; }
+.notch-in .lg-fuji { height: clamp(22px, 2.4vw, 32px); }
+.notch-in .lg-misa { height: clamp(18px, 2vw, 26px); }
+.notch-in .lg-x { font: 700 14px var(--f-head); color: #94a3b8; user-select: none; }
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 1.02fr;
+  gap: clamp(24px, 3.8vw, 48px);
+  align-items: center;
+}
+.hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.btn-pri, .btn-sec {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  text-decoration: none;
+  font: 600 14px var(--f-head);
+  transition: transform 0.2s var(--ease), box-shadow 0.25s, background 0.25s;
+}
+.btn-pri {
+  background: linear-gradient(100deg, #0066cc, #2563eb);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(0, 102, 204, 0.4);
+}
+.btn-pri:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(59, 158, 255, 0.48); }
+.btn-sec {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(148, 179, 232, 0.3);
+  color: #fff;
+}
+.btn-sec:hover { background: rgba(255, 255, 255, 0.14); transform: translateY(-2px); }
+
+/* Mini-Dashboard FUJI Phúc Long (Chuẩn Linear/Stripe) */
+.fuji-dash {
+  background: rgba(11, 23, 48, 0.92);
+  border: 1px solid rgba(148, 179, 232, 0.26);
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+.fd-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 16px;
+  background: rgba(255, 255, 255, 0.04);
+  border-bottom: 1px solid rgba(148, 179, 232, 0.16);
+}
+.fd-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 600 12.5px var(--f-head);
+  color: #e2e8f0;
+}
+.fd-dots { display: inline-flex; gap: 5px; }
+.fd-dots i { width: 8px; height: 8px; border-radius: 50%; background: rgba(148, 179, 232, 0.35); }
+.fd-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 600 11px var(--f-head);
+  color: #4ade80;
+  background: rgba(34, 197, 94, 0.12);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.fd-live i { width: 6px; height: 6px; border-radius: 50%; background: #4ade80; }
+
+.fd-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  padding: 14px 16px 10px;
+}
+.fd-m {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 179, 232, 0.14);
+  border-radius: 11px;
+  padding: 10px 12px;
+}
+.fd-m b { display: block; font: 800 20px var(--f-head); color: #fff; line-height: 1.1; }
+.fd-m.warn b { color: var(--gold); }
+.fd-m.info b { color: var(--sky); }
+.fd-m span { font-size: 11px; color: var(--ink-dark-3); }
+
+.fd-list { padding: 4px 16px 14px; display: flex; flex-direction: column; gap: 9px; }
+.fd-row {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(148, 179, 232, 0.12);
+  border-radius: 10px;
+  padding: 10px 12px;
+}
+.fd-rtop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+  font-size: 12.5px;
+}
+.fd-rtop strong { font: 600 13px var(--f-head); color: #f8fafc; }
+.fd-st {
+  font: 600 11px var(--f-head);
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.fd-st.ok { background: rgba(34, 197, 94, 0.15); color: #4ade80; }
+.fd-st.wait { background: rgba(246, 196, 84, 0.16); color: var(--gold); }
+.fd-prog {
+  height: 5px;
+  border-radius: 999px;
+  background: rgba(148, 179, 232, 0.18);
+  overflow: hidden;
+}
+.fd-prog span {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38bdf8, #3b82f6);
+}
+.fd-prog.gold span { background: linear-gradient(90deg, #f59e0b, #f6c454); }
+
+.fd-foot {
+  padding: 10px 16px;
+  background: rgba(0, 102, 204, 0.12);
+  border-top: 1px solid rgba(148, 179, 232, 0.14);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font: 600 11.5px var(--f-head);
+  color: #cbd5e1;
+}
+
+/* Bento KPI chân trang Bìa */
+.hero-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 28px;
+}
+.kpi-pill {
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 179, 232, 0.16);
+  border-radius: 14px;
+  padding: 14px 18px;
+}
+.kpi-pill b {
+  display: block;
+  font: 800 clamp(22px, 2.2vw, 28px) var(--f-head);
+  color: var(--sky);
+  line-height: 1.15;
+}
+.kpi-pill span { font-size: 12.5px; color: var(--ink-dark-2); }
+
+/* ---------- TRANG 02: 3 TIÊU CHÍ (APPLE BENTO — QUY TẮC 90 GIÂY) ---------- */
+.crit-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 10px;
+}
+.crit-card {
+  background: var(--bg-dark-card);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.25s var(--ease), border-color 0.25s;
+}
+.crit-card:hover { transform: translateY(-4px); border-color: rgba(108, 192, 255, 0.5); }
+.crit-top { display: flex; align-items: center; justify-content: space-between; }
+.crit-kpi {
+  font: 800 30px var(--f-head);
+  background: var(--grad-sky);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.1;
+}
+.crit-ic {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background: rgba(59, 158, 255, 0.14);
+  border: 1px solid rgba(108, 192, 255, 0.24);
+  display: grid;
+  place-items: center;
+  color: var(--sky);
+}
+.crit-card h3 { font: 700 18px var(--f-head); margin: 4px 0 0; color: #fff; }
+.crit-card p { margin: 0; font-size: 14px; color: var(--ink-dark-2); line-height: 1.55; }
+.crit-note {
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--line-dark);
+  font: 600 12px var(--f-head);
+  color: var(--gold);
+}
+
+.certs-bar {
+  margin-top: 24px;
+  padding: 14px 20px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.97);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+.certs-bar span {
+  font: 700 12px var(--f-head);
+  color: #1e3a8a;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.certs-logos { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 28px); flex-wrap: wrap; }
+.certs-logos img { height: 34px; width: auto; object-fit: contain; }
+
+/* ---------- TRANG 04: TIMELINE 30+ NĂM MISA (BENTO GỌN CHỮ) ---------- */
+.ten-layout {
+  display: grid;
+  grid-template-columns: 1.18fr 0.82fr;
+  gap: 24px;
+  align-items: stretch;
+}
+.tl-tabs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 8px; margin-bottom: 14px; }
+.tl-btn {
+  position: relative;
+  padding: 11px 6px;
+  border-radius: 11px;
+  border: 1px solid var(--line-dark);
+  background: rgba(255, 255, 255, 0.04);
+  text-align: center;
+  transition: background 0.25s, border-color 0.25s;
+  overflow: hidden;
+}
+.tl-btn b { display: block; font: 700 14.5px var(--f-head); color: #fff; }
+.tl-btn small { display: block; font-size: 11px; color: var(--ink-dark-3); margin-top: 2px; }
+.tl-btn:hover { background: rgba(59, 158, 255, 0.12); }
+.tl-btn.on { background: rgba(0, 102, 204, 0.26); border-color: var(--sky); }
+.tl-btn.on b { color: var(--gold); }
+.tl-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: var(--grad-sky);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.tl-btn.on::after { animation: tlProg 6s linear forwards; }
+@keyframes tlProg { to { transform: scaleX(1); } }
+
+.tl-stage {
+  background: var(--bg-dark-card);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius);
+  padding: 24px;
+  min-height: 196px;
+}
+.tl-pane { display: none; animation: fadeInUp 0.35s var(--ease); }
+.tl-pane.on { display: block; }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.tl-pane .tl-yr {
+  display: inline-block;
+  font: 700 11.5px var(--f-head);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(246, 196, 84, 0.16);
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+.tl-pane h3 { font: 700 20px var(--f-head); margin: 0 0 8px; color: #fff; }
+.tl-pane p { margin: 0 0 14px; color: var(--ink-dark-2); font-size: 14.5px; }
+.tl-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.tl-tags span {
+  font: 600 11.5px var(--f-head);
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: rgba(59, 158, 255, 0.14);
+  color: var(--sky);
+}
+
+.ten-side { display: flex; flex-direction: column; gap: 12px; }
+.eco-card {
+  border-radius: var(--radius);
+  overflow: hidden;
+  border: 1px solid var(--line-dark);
+  background: #0c1f42;
+}
+.eco-card img { width: 100%; height: 170px; object-fit: cover; }
+.eco-stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.stat-box {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--line-dark);
+  border-radius: 12px;
+  padding: 13px 15px;
+}
+.stat-box b { display: block; font: 800 24px var(--f-head); color: var(--gold); line-height: 1.15; }
+.stat-box span { font-size: 12px; color: var(--ink-dark-2); }
+
+/* ---------- TRANG 05: MARQUEE ÊM (68s/76s, GIẢM BÃO HÒA) + DẢI Ý NGHĨA FUJI ---------- */
+.mq2 { display: flex; flex-direction: column; gap: 12px; margin-bottom: 24px; }
+.mq {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.mq-t {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: max-content;
+  padding: 4px 0;
+  animation: mqSlide 68s linear infinite;
+  animation-play-state: paused;
+}
+.board.live .mq-t { animation-play-state: running; }
+.mq.rev .mq-t { animation-direction: reverse; animation-duration: 76s; }
+.mq:hover .mq-t { animation-play-state: paused !important; }
+@keyframes mqSlide { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.lg-chip {
+  flex: none;
+  height: 60px;
+  min-width: 150px;
+  padding: 10px 18px;
+  border-radius: 11px;
+  background: #fafbfd;
+  border: 1px solid var(--line-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.25s, background 0.25s;
+}
+.lg-chip img {
+  max-height: 36px;
+  max-width: 120px;
+  width: auto;
+  object-fit: contain;
+  filter: grayscale(82%) opacity(0.72);
+  transition: filter 0.3s ease;
+}
+.lg-chip:hover { border-color: #bfd8ff; background: #fff; }
+.lg-chip:hover img { filter: grayscale(0%) opacity(1); }
+
+/* Carousel 3 thẻ nhận xét lãnh đạo */
+.qt-stage { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; align-items: stretch; }
+.qt-card {
+  position: relative;
+  background: #f8fafd;
+  border: 1px solid var(--line-light);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  opacity: 0.68;
+  transform: scale(0.97);
+  transition: transform 0.4s var(--ease), opacity 0.4s, box-shadow 0.4s, border-color 0.3s, background 0.3s;
+  cursor: pointer;
+  overflow: hidden;
+}
+.qt-card.q0 {
+  opacity: 1;
+  transform: scale(1.01);
+  background: #fff;
+  border-color: var(--misa-blue-bright);
+  box-shadow: 0 14px 34px rgba(0, 102, 204, 0.12);
+}
+.qt-head { display: flex; align-items: center; gap: 12px; }
+.qt-head img {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #dbeafe;
+  flex: none;
+}
+.qt-head b { display: block; font: 700 14px var(--f-head); color: var(--ink-light); }
+.qt-head small { display: block; font-size: 11.5px; color: var(--ink-light-3); line-height: 1.35; }
+.qt-card blockquote { margin: 0; font-size: 13.5px; color: var(--ink-light-2); line-height: 1.58; }
+.qt-bar {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, #0066cc, #38bdf8);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.qt-card.q0 .qt-bar { animation: tlProg 6.5s linear forwards; }
+
+/* Dải kết luận McKinsey Editorial: "Ý nghĩa với FUJI Phúc Long" */
+.fuji-takeaway {
+  margin-top: 20px;
+  padding: 16px 22px;
+  border-radius: 14px;
+  background: #f0f6ff;
+  border-left: 4px solid var(--misa-blue);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  color: var(--ink-light);
+}
+.fuji-takeaway b {
+  font-family: var(--f-head);
+  color: var(--misa-blue);
+  white-space: nowrap;
+}
+
+/* ---------- TRANG 06: CASE STUDY CÙNG PHÂN KHÚC + POPUP MODAL ---------- */
+.peer-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.peer-card {
+  position: relative;
+  background: #fff;
+  border: 1px solid var(--line-light);
+  border-radius: var(--radius);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 0.25s var(--ease), border-color 0.25s, box-shadow 0.25s;
+}
+.peer-card:hover { transform: translateY(-4px); border-color: var(--misa-blue); box-shadow: var(--shadow-lg); }
+.peer-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.peer-tag {
+  font: 700 11.5px var(--f-head);
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #e8f1ff;
+  color: var(--misa-blue);
+}
+.peer-kpi { font: 700 12.5px var(--f-head); color: var(--green); }
+.peer-card h3 { font: 700 17.5px var(--f-head); margin: 2px 0 0; color: var(--ink-light); }
+.peer-card p { margin: 0; font-size: 13.5px; color: var(--ink-light-2); }
+.peer-more {
+  margin-top: auto;
+  padding-top: 8px;
+  font: 600 12.5px var(--f-head);
+  color: var(--misa-blue);
+}
+
+/* Popup Modal chung */
+.popup {
+  position: fixed;
+  inset: 0;
+  z-index: 95;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s, visibility 0.25s;
+}
+.popup.open { opacity: 1; visibility: visible; }
+.popup-scrim { position: absolute; inset: 0; background: rgba(5, 12, 30, 0.72); backdrop-filter: blur(6px); }
+.popup-box {
+  position: relative;
+  z-index: 1;
+  width: min(620px, 100%);
+  max-height: 86vh;
+  overflow-y: auto;
+  background: #fff;
+  color: var(--ink-light);
+  border-radius: 20px;
+  padding: 26px;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+  transform: translateY(14px) scale(0.97);
+  transition: transform 0.3s var(--ease);
+}
+.popup.open .popup-box { transform: none; }
+.popup-close {
+  position: absolute;
+  right: 16px;
+  top: 16px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--line-light);
+  background: #f8fafd;
+  font-size: 20px;
+  color: var(--ink-light);
+  display: grid;
+  place-items: center;
+}
+.popup-box h3 { font: 700 20px var(--f-head); margin: 8px 0 14px; padding-right: 36px; }
+.popup-sec { padding: 13px 15px; border-radius: 12px; background: #f5f8fd; margin-bottom: 10px; }
+.popup-sec b { display: block; font: 700 12px var(--f-head); color: var(--misa-blue); text-transform: uppercase; margin-bottom: 4px; }
+.popup-sec p { margin: 0; font-size: 14px; color: var(--ink-light-2); }
+
+/* Gợi ý vuốt ngang trên Mobile (chỉ hiện <= 640px) */
+.swipe-hint { display: none; }
+
+/* ---------- ZALO-FIRST MOBILE UX (Vuốt ngang mượt 1 ngón cái) ---------- */
+@media (max-width: 960px) {
+  .hero-grid, .ten-layout { grid-template-columns: 1fr; }
+  .crit-grid, .qt-stage { grid-template-columns: 1fr; }
+  .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+  .peer-grid { grid-template-columns: 1fr; }
+  .fuji-takeaway { flex-direction: column; align-items: flex-start; gap: 6px; }
+}
+
+@media (max-width: 640px) {
+  .tl-tabs { grid-template-columns: repeat(3, 1fr); }
+  .notch-in { padding: 7px 14px; }
+  .fd-metrics { grid-template-columns: repeat(3, 1fr); gap: 6px; padding: 10px 12px; }
+  .fd-m b { font-size: 17px; }
+
+  .swipe-hint {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font: 600 11.5px var(--f-head);
+    opacity: 0.72;
+    margin: 0 0 10px;
+  }
+
+  /* Cụm thẻ vuốt ngang mượt bằng 1 ngón cái (scroll-snap) */
+  .hero-kpis,
+  .crit-grid,
+  .qt-stage,
+  .peer-grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    gap: 12px;
+    padding-bottom: 8px;
+    scrollbar-width: none;
+  }
+  .hero-kpis::-webkit-scrollbar,
+  .crit-grid::-webkit-scrollbar,
+  .qt-stage::-webkit-scrollbar,
+  .peer-grid::-webkit-scrollbar { display: none; }
+
+  .hero-kpis .kpi-pill { flex: 0 0 64%; scroll-snap-align: start; }
+  .crit-grid .crit-card { flex: 0 0 84%; scroll-snap-align: start; }
+  .qt-stage .qt-card { flex: 0 0 86%; scroll-snap-align: start; opacity: 1; transform: none; }
+  .peer-grid .peer-card { flex: 0 0 86%; scroll-snap-align: start; }
+}
