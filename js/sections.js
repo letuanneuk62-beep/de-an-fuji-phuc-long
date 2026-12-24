@@ -140,15 +140,10 @@
     });
   }
 
-  /* 5. SƠ ĐỒ VẬN HÀNH LIÊN PHÒNG BAN (#hien-tai) — Chuyển AMIS ↔ Zalo & soi điểm chạm ①–⑤ */
+  /* 5. SƠ ĐỒ ĐIỂM NÓNG (#hien-tai) — Soi điểm chạm ①–⑤ khi di chuột / bấm thẻ */
   const swSec = document.getElementById('hien-tai');
   if (swSec) {
-    const swTabs = Array.from(swSec.querySelectorAll('.sw-tab'));
-    const swPanes = Array.from(swSec.querySelectorAll('.sw-pane'));
-    const swFoots = Array.from(swSec.querySelectorAll('.sw-foot'));
     const swBoard = swSec.querySelector('.sw-board');
-    const swTitle = swSec.querySelector('.sw-title');
-    const swLegend = swSec.querySelector('.sw-legend-bar');
     let lockedStep = null;
 
     function clearHighlight() {
@@ -164,26 +159,6 @@
         el.classList.toggle('hi', el.dataset.step === step);
       });
     }
-
-    function setSwMode(mode) {
-      lockedStep = null;
-      clearHighlight();
-      swTabs.forEach(btn => {
-        const on = btn.dataset.swMode === mode;
-        btn.classList.toggle('on', on);
-        btn.setAttribute('aria-selected', String(on));
-      });
-      swPanes.forEach(p => p.classList.toggle('on', p.dataset.swPane === mode));
-      swFoots.forEach(f => f.classList.toggle('on', f.dataset.swFoot === mode));
-      if (swBoard) swBoard.dataset.swActive = mode;
-      if (swLegend) swLegend.classList.toggle('is-pain', mode === 'pain');
-      if (swTitle) {
-        const html = mode === 'pain' ? swTitle.dataset.titlePain : swTitle.dataset.titleAmis;
-        if (html) swTitle.innerHTML = html;
-      }
-    }
-
-    swTabs.forEach(btn => btn.addEventListener('click', () => setSwMode(btn.dataset.swMode)));
 
     swSec.querySelectorAll('.sw-pill, .sw-node, .sw-badge').forEach(el => {
       const step = el.dataset.step;
