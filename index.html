@@ -63,7 +63,7 @@
       <a href="#cung-phan-khuc" data-t="06 · DN cùng phân khúc"></a>
 
       <a href="#boi-canh" class="ch" data-t="07 · 8 Bộ phận × 9 Khu dự án"></a>
-      <a href="#hien-tai" data-t="08 · 5 nút thắt vận hành Zalo"></a>
+      <a href="#hien-tai" data-t="08 · Sơ đồ phối hợp liên phòng ban"></a>
 
       <a href="#kien-truc" class="ch" data-t="09 · Kiến trúc 1 trục dữ liệu"></a>
       <a href="#uc-cong-viec" data-t="10 · Demo: AMIS Công việc"></a>
@@ -111,7 +111,7 @@
 
       <h5>Phần 02 · Bối cảnh & Điểm đau FUJI</h5>
       <a href="#boi-canh"><i>07</i> 08 Bộ phận chuyên môn × 09 Khu dự án</a>
-      <a href="#hien-tai"><i>08</i> 05 nút thắt khi điều hành qua Zalo & bản giấy</a>
+      <a href="#hien-tai"><i>08</i> Sơ đồ phối hợp liên phòng ban (AMIS vs. Zalo)</a>
 
       <h5>Phần 03 · Giải pháp Dữ liệu & 3 Demo</h5>
       <a href="#kien-truc"><i>09</i> Một trục dữ liệu hợp nhất — Triển khai 2 giai đoạn</a>
@@ -618,51 +618,411 @@
       </div>
     </section>
 
-    <!-- 08 · 05 NÚT THẮT VẬN HÀNH QUA ZALO -->
-    <section id="hien-tai" class="board dark" data-ch="c3">
+    <!-- 08 · SƠ ĐỒ VẬN HÀNH LIÊN PHÒNG BAN (AMIS CÔNG VIỆC · QUY TRÌNH · WESIGN VS. ZALO) -->
+    <section id="hien-tai" class="board light" data-ch="c3">
       <div class="wrap">
-        <p class="eyebrow rv"><span class="eb-n">08</span><span>Phần 02 · Bối cảnh FUJI Phúc Long</span><span class="eb-sep">›</span><span>Điểm đau vận hành</span></p>
-        <h2 class="rv">05 nút thắt khi điều hành 60–65 nhân sự &amp; 9 dự án <span class="g">qua Zalo và bản giấy</span></h2>
-        <p class="lead rv">Zalo rất tiện để nhắn tin nhanh, nhưng với 10 đầu mối giao việc và Ban lãnh đạo thường xuyên đi công tác, nhóm chat tạo ra 5 điểm mù lớn:</p>
+        <div class="sw-head rv">
+          <div>
+            <p class="eyebrow"><span class="eb-n">08</span><span>SƠ ĐỒ VẬN HÀNH FUJI PHÚC LONG</span><span class="eb-sep">›</span><span>Phối hợp liên phòng ban</span></p>
+            <h2 class="sw-title" data-title-amis='Luồng phối hợp liên phòng ban: <span class="sw-hl-amis">xuyên suốt trên AMIS Công việc · Quy trình · WeSign</span>' data-title-pain='Điểm nóng hiện tại: <span class="sw-hl-pain">dữ liệu rời rạc qua Zalo và bản giấy</span>'>
+              Luồng phối hợp liên phòng ban: <span class="sw-hl-amis">xuyên suốt trên AMIS Công việc · Quy trình · WeSign</span>
+            </h2>
+          </div>
 
-        <p class="swipe-hint">← Vuốt ngang xem 5 điểm nóng →</p>
-        <div class="pain-grid rv">
-          <article class="pain-card">
-            <span class="pain-tag">Điểm nóng 01</span>
-            <h3>Giao việc trôi tin nhắn</h3>
-            <p>Đầu việc nằm rải rác trong hàng chục nhóm Zalo dự án — khi có sự cố không rõ ai chịu trách nhiệm chính và hạn chót.</p>
-          </article>
-          <article class="pain-card">
-            <span class="pain-tag">Điểm nóng 02</span>
-            <h3>Đi công tác bị "mù" tiến độ</h3>
-            <p>Muốn nắm tiến độ CCN Tăng Tiến, NOXH Nội Hoàng hay hồ sơ pháp lý, Giám đốc phải gọi điện hỏi từng Trưởng ban.</p>
-          </article>
-          <article class="pain-card">
-            <span class="pain-tag">Điểm nóng 03</span>
-            <h3>Tắc duyệt tạm ứng &amp; vật tư</h3>
-            <p>Phiếu tạm ứng, mua hóa chất Trạm XLNT, duyệt hợp đồng phải chờ bản giấy hoặc gửi ảnh chụp Zalo — khó kiểm soát định mức.</p>
-          </article>
-          <article class="pain-card">
-            <span class="pain-tag">Điểm nóng 04</span>
-            <h3>Rủi ro trễ công văn 2 văn phòng</h3>
-            <p>Công văn từ Ban QL KCN, Sở TN&amp;MT, PCCC luân chuyển giữa VP Hà Nội ↔ Bắc Ninh dễ chậm phúc đáp, khó tra lịch sử bút phê.</p>
-          </article>
-          <article class="pain-card">
-            <span class="pain-tag">Điểm nóng 05</span>
-            <h3>Báo cáo thủ công bằng Excel</h3>
-            <p>Mất thời gian tổng hợp báo cáo tuần; cuối tháng thiếu dữ liệu khách quan về tỷ lệ hoàn thành đúng hạn của từng nhân sự.</p>
-          </article>
-          <article class="pain-card goal">
-            <span class="pain-tag">Mục tiêu chuyển đổi</span>
-            <h3>1 Nền tảng — Trả Zalo về đúng chỗ</h3>
-            <p>100% đầu việc, phê duyệt &amp; công văn chạy trên <strong>MISA AMIS</strong>. Zalo chỉ dùng trao đổi nhanh, không giao việc &amp; không duyệt chi.</p>
-          </article>
+          <div class="sw-switch" role="tablist" aria-label="Chế độ xem sơ đồ vận hành">
+            <button type="button" class="sw-tab on" data-sw-mode="amis" role="tab" aria-selected="true">
+              <span class="sw-dot amis"></span>Khi có MISA AMIS
+            </button>
+            <button type="button" class="sw-tab" data-sw-mode="pain" role="tab" aria-selected="false">
+              <span class="sw-dot pain"></span>Hiện tại (Zalo &amp; Giấy)
+            </button>
+          </div>
+        </div>
+
+        <div class="sw-legend-bar rv" data-sw-view="amis">
+          <div class="sw-apps">
+            <span class="sw-app cv"><i></i><b>AMIS Công việc</b> · Giao việc 9 dự án &amp; KPI realtime</span>
+            <span class="sw-app qt"><i></i><b>AMIS Quy trình</b> · Đề xuất vật tư, tạm ứng &amp; hạn mức</span>
+            <span class="sw-app ws"><i></i><b>AMIS WeSign</b> · Ký số Mobile 1 chạm</span>
+          </div>
+          <span class="sw-hint">Bấm ①–⑤ để soi từng bước</span>
+        </div>
+
+        <p class="swipe-hint">← Vuốt ngang xem trọn sơ đồ luồng phối hợp →</p>
+
+        <!-- KHUNG SƠ ĐỒ SWIMLANE VECTOR 4K -->
+        <div class="sw-board rv" data-sw-active="amis">
+
+          <!-- ========== CHẾ ĐỘ 1 (MẶC ĐỊNH): KHI ĐÃ CÓ AMIS CÔNG VIỆC · QUY TRÌNH · WESIGN ========== -->
+          <div class="sw-pane on" data-sw-pane="amis">
+            <svg class="sw-svg" viewBox="0 0 1120 408" role="img" aria-label="Sơ đồ phối hợp liên phòng ban FUJI Phúc Long khi có AMIS Công việc, Quy trình và WeSign">
+              <defs>
+                <filter id="swCardShadow" x="-8%" y="-12%" width="116%" height="132%">
+                  <feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.06"/>
+                </filter>
+                <marker id="arrCv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066cc"/>
+                </marker>
+                <marker id="arrQt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#6366f1"/>
+                </marker>
+                <marker id="arrWs" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f9d58"/>
+                </marker>
+              </defs>
+
+              <!-- 6 LÀN PHÒNG BAN (68px/làn) -->
+              <rect x="0" y="0" width="1120" height="68" fill="#eef6ff"/>
+              <rect x="0" y="68" width="1120" height="68" fill="#ffffff"/>
+              <rect x="0" y="136" width="1120" height="68" fill="#f8fafc"/>
+              <rect x="0" y="204" width="1120" height="68" fill="#ffffff"/>
+              <rect x="0" y="272" width="1120" height="68" fill="#f8fafc"/>
+              <rect x="0" y="340" width="1120" height="68" fill="#f0fdf4"/>
+
+              <g stroke="#e2e8f0" stroke-width="1">
+                <line x1="0" y1="68" x2="1120" y2="68"/>
+                <line x1="0" y1="136" x2="1120" y2="136"/>
+                <line x1="0" y1="204" x2="1120" y2="204"/>
+                <line x1="0" y1="272" x2="1120" y2="272"/>
+                <line x1="0" y1="340" x2="1120" y2="340"/>
+              </g>
+
+              <!-- CỘT TRÁI: TÊN BỘ PHẬN -->
+              <g font-family="Lexend, Be Vietnam Pro, sans-serif">
+                <text x="20" y="30" font-size="13.5" font-weight="700" fill="#0f172a">Ban Lãnh đạo</text>
+                <text x="20" y="48" font-size="11" font-weight="500" fill="#0066cc">VP Hà Nội · Mobile công tác</text>
+
+                <text x="20" y="98" font-size="13.5" font-weight="700" fill="#0f172a">Ban Đầu tư &amp; GPMB</text>
+                <text x="20" y="116" font-size="11" font-weight="500" fill="#64748b">Pháp lý · 9 Khu dự án</text>
+
+                <text x="20" y="166" font-size="13.5" font-weight="700" fill="#0f172a">Ban XD, Hạ tầng &amp; XLNT</text>
+                <text x="20" y="184" font-size="11" font-weight="500" fill="#64748b">Hiện trường · VP Bắc Ninh</text>
+
+                <text x="20" y="234" font-size="13.5" font-weight="700" fill="#0f172a">Ban Tài chính</text>
+                <text x="20" y="252" font-size="11" font-weight="500" fill="#64748b">Thẩm định · Thanh toán</text>
+
+                <text x="20" y="302" font-size="13.5" font-weight="700" fill="#0f172a">Ban Hành chính &amp; KH</text>
+                <text x="20" y="320" font-size="11" font-weight="500" fill="#64748b">Hợp đồng · VP HN – BN</text>
+
+                <text x="20" y="370" font-size="13.5" font-weight="700" fill="#0f172a">Điều hành &amp; Báo cáo</text>
+                <text x="20" y="388" font-size="11" font-weight="600" fill="#0f9d58">Tự động 100% · Không Excel</text>
+              </g>
+
+              <!-- MŨI TÊN LIÊN THÔNG -->
+              <g fill="none" stroke-width="2">
+                <path d="M 299 56 L 299 78" stroke="#0066cc" marker-end="url(#arrCv)"/>
+                <path d="M 378 102 L 398 102" stroke="#0066cc" marker-end="url(#arrCv)"/>
+                <path d="M 479 124 L 479 146" stroke="#0066cc" marker-end="url(#arrCv)"/>
+                <path d="M 558 170 L 578 170" stroke="#6366f1" marker-end="url(#arrQt)"/>
+                <path d="M 659 192 L 659 214" stroke="#6366f1" marker-end="url(#arrQt)"/>
+                <path d="M 738 238 L 758 238" stroke="#6366f1" marker-end="url(#arrQt)"/>
+                <path d="M 839 260 L 839 282" stroke="#0f9d58" marker-end="url(#arrWs)"/>
+                <path d="M 918 306 L 938 306" stroke="#0f9d58" marker-end="url(#arrWs)"/>
+                <path d="M 1019 328 L 1019 350" stroke="#0066cc" marker-end="url(#arrCv)"/>
+              </g>
+
+              <!-- NHÃN TRÊN ĐƯỜNG CHUYỂN TIẾP -->
+              <g font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600">
+                <text x="307" y="71" fill="#0066cc">giao việc cha–con</text>
+                <text x="487" y="139" fill="#0066cc">tự động liên kết</text>
+                <text x="667" y="207" fill="#6366f1">chuyển thẩm định</text>
+                <text x="847" y="275" fill="#0f9d58">trình ký số Mobile</text>
+                <text x="1010" y="343" fill="#0066cc" text-anchor="end">đồng bộ realtime</text>
+              </g>
+
+              <!-- CÁC KHỐI NGHIỆP VỤ (NODES: 158x44) -->
+              <g class="sw-node" data-step="1" filter="url(#swCardShadow)">
+                <rect x="220" y="12" width="158" height="44" rx="10" fill="#ffffff" stroke="#0066cc" stroke-width="1.8"/>
+                <text x="299" y="31" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Giao kế hoạch 9 dự án</text>
+                <text x="299" y="46" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#0066cc">AMIS Công việc</text>
+              </g>
+
+              <g class="sw-node" data-step="1" filter="url(#swCardShadow)">
+                <rect x="220" y="80" width="158" height="44" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+                <text x="299" y="99" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Pháp lý &amp; GPMB</text>
+                <text x="299" y="114" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#475569">Rõ người · rõ hạn chót</text>
+              </g>
+
+              <g class="sw-node" data-step="1" filter="url(#swCardShadow)">
+                <rect x="400" y="80" width="158" height="44" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+                <text x="479" y="99" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Cập nhật tiến độ</text>
+                <text x="479" y="114" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#0066cc">AMIS Công việc</text>
+              </g>
+
+              <g class="sw-node" data-step="2" filter="url(#swCardShadow)">
+                <rect x="400" y="148" width="158" height="44" rx="10" fill="#ffffff" stroke="#93c5fd" stroke-width="1.5"/>
+                <text x="479" y="167" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Thi công &amp; Trạm XLNT</text>
+                <text x="479" y="182" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#475569">Ảnh hiện trường tập trung</text>
+              </g>
+
+              <g class="sw-node" data-step="2" filter="url(#swCardShadow)">
+                <rect x="580" y="148" width="158" height="44" rx="10" fill="#f5f3ff" stroke="#6366f1" stroke-width="1.8"/>
+                <text x="659" y="167" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Đề nghị vật tư / chi</text>
+                <text x="659" y="182" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#6366f1">AMIS Quy trình · 3 BG</text>
+              </g>
+
+              <g class="sw-node" data-step="3" filter="url(#swCardShadow)">
+                <rect x="580" y="216" width="158" height="44" rx="10" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+                <text x="659" y="235" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Thẩm định &amp; Rẽ nhánh</text>
+                <text x="659" y="250" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#6366f1">AMIS Quy trình · Hạn mức</text>
+              </g>
+
+              <g class="sw-node" data-step="3" filter="url(#swCardShadow)">
+                <rect x="760" y="216" width="158" height="44" rx="10" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.5"/>
+                <text x="839" y="235" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Duyệt chi &amp; Giải ngân</text>
+                <text x="839" y="250" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#475569">Đúng định mức ngân sách</text>
+              </g>
+
+              <g class="sw-node" data-step="4" filter="url(#swCardShadow)">
+                <rect x="760" y="284" width="158" height="44" rx="10" fill="#ecfdf5" stroke="#0f9d58" stroke-width="1.8"/>
+                <text x="839" y="303" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Ký số 1 chạm Mobile</text>
+                <text x="839" y="318" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#0f9d58">AMIS WeSign · Hợp pháp</text>
+              </g>
+
+              <g class="sw-node" data-step="4" filter="url(#swCardShadow)">
+                <rect x="940" y="284" width="158" height="44" rx="10" fill="#ffffff" stroke="#86efac" stroke-width="1.5"/>
+                <text x="1019" y="303" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Ban hành &amp; Lưu 2 VP</text>
+                <text x="1019" y="318" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#475569">HĐ thuê · Công văn HN–BN</text>
+              </g>
+
+              <g class="sw-node" data-step="5" filter="url(#swCardShadow)">
+                <rect x="940" y="352" width="158" height="44" rx="10" fill="#eff6ff" stroke="#0066cc" stroke-width="1.8"/>
+                <text x="1019" y="371" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Dashboard &amp; KPI</text>
+                <text x="1019" y="386" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="600" fill="#0066cc">AMIS Công việc · Realtime</text>
+              </g>
+
+              <!-- 5 ĐIỂM CHẠM ĐÁNH SỐ (1..5) -->
+              <g class="sw-badge" data-step="1">
+                <circle cx="386" cy="81" r="11.5" fill="#0066cc" stroke="#ffffff" stroke-width="2"/>
+                <text x="386" y="85" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+              </g>
+              <g class="sw-badge" data-step="2">
+                <circle cx="566" cy="149" r="11.5" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
+                <text x="566" y="153" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+              </g>
+              <g class="sw-badge" data-step="3">
+                <circle cx="746" cy="217" r="11.5" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
+                <text x="746" y="221" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+              </g>
+              <g class="sw-badge" data-step="4">
+                <circle cx="926" cy="285" r="11.5" fill="#0f9d58" stroke="#ffffff" stroke-width="2"/>
+                <text x="926" y="289" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+              </g>
+              <g class="sw-badge" data-step="5">
+                <circle cx="1096" cy="353" r="11.5" fill="#0066cc" stroke="#ffffff" stroke-width="2"/>
+                <text x="1096" y="357" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">5</text>
+              </g>
+            </svg>
+          </div>
+
+          <!-- ========== CHẾ ĐỘ 2: HIỆN TẠI (ZALO & BẢN GIẤY — 05 NÚT THẮT) ========== -->
+          <div class="sw-pane" data-sw-pane="pain">
+            <svg class="sw-svg" viewBox="0 0 1120 408" role="img" aria-label="Sơ đồ 5 nút thắt vận hành hiện tại qua Zalo và bản giấy của FUJI Phúc Long">
+              <defs>
+                <filter id="swPainShadow" x="-8%" y="-12%" width="116%" height="132%">
+                  <feDropShadow dx="0" dy="2.5" stdDeviation="3.5" flood-color="#0f172a" flood-opacity="0.05"/>
+                </filter>
+                <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#e11d48"/>
+                </marker>
+              </defs>
+
+              <!-- 6 LÀN PHÒNG BAN -->
+              <rect x="0" y="0" width="1120" height="68" fill="#fff7ed"/>
+              <rect x="0" y="68" width="1120" height="68" fill="#ffffff"/>
+              <rect x="0" y="136" width="1120" height="68" fill="#f8fafc"/>
+              <rect x="0" y="204" width="1120" height="68" fill="#ffffff"/>
+              <rect x="0" y="272" width="1120" height="68" fill="#f8fafc"/>
+              <rect x="0" y="340" width="1120" height="68" fill="#ffffff"/>
+
+              <g stroke="#e2e8f0" stroke-width="1">
+                <line x1="0" y1="68" x2="1120" y2="68"/>
+                <line x1="0" y1="136" x2="1120" y2="136"/>
+                <line x1="0" y1="204" x2="1120" y2="204"/>
+                <line x1="0" y1="272" x2="1120" y2="272"/>
+                <line x1="0" y1="340" x2="1120" y2="340"/>
+              </g>
+
+              <!-- CỘT TRÁI -->
+              <g font-family="Lexend, Be Vietnam Pro, sans-serif">
+                <text x="20" y="30" font-size="13.5" font-weight="700" fill="#0f172a">Ban Lãnh đạo</text>
+                <text x="20" y="48" font-size="11" font-weight="500" fill="#c2410c">Nhóm Zalo, hay đi công tác</text>
+
+                <text x="20" y="98" font-size="13.5" font-weight="700" fill="#0f172a">Ban Đầu tư &amp; GPMB</text>
+                <text x="20" y="116" font-size="11" font-weight="500" fill="#64748b">Zalo dự án, file rời</text>
+
+                <text x="20" y="166" font-size="13.5" font-weight="700" fill="#0f172a">Ban XD, Hạ tầng &amp; XLNT</text>
+                <text x="20" y="184" font-size="11" font-weight="500" fill="#64748b">Sổ công trường, ảnh Zalo</text>
+
+                <text x="20" y="234" font-size="13.5" font-weight="700" fill="#0f172a">Ban Tài chính</text>
+                <text x="20" y="252" font-size="11" font-weight="500" fill="#64748b">Phiếu giấy, Excel thủ công</text>
+
+                <text x="20" y="302" font-size="13.5" font-weight="700" fill="#0f172a">Ban Hành chính &amp; KH</text>
+                <text x="20" y="320" font-size="11" font-weight="500" fill="#64748b">Chuyển phát giấy HN – BN</text>
+
+                <text x="20" y="370" font-size="13.5" font-weight="700" fill="#0f172a">Điều hành &amp; Báo cáo</text>
+                <text x="20" y="388" font-size="11" font-weight="500" fill="#64748b">Tổng hợp tay cuối tuần</text>
+              </g>
+
+              <!-- MŨI TÊN ĐỨT ĐOẠN MÀU ĐỎ -->
+              <g fill="none" stroke="#e11d48" stroke-width="1.8" stroke-dasharray="5 4">
+                <path d="M 299 56 L 299 78" marker-end="url(#arrRed)"/>
+                <path d="M 378 102 L 398 102" marker-end="url(#arrRed)"/>
+                <path d="M 479 124 L 479 146" marker-end="url(#arrRed)"/>
+                <path d="M 558 170 L 578 170" marker-end="url(#arrRed)"/>
+                <path d="M 659 192 L 659 214" marker-end="url(#arrRed)"/>
+                <path d="M 738 238 L 758 238" marker-end="url(#arrRed)"/>
+                <path d="M 839 260 L 839 282" marker-end="url(#arrRed)"/>
+                <path d="M 918 306 L 938 306" marker-end="url(#arrRed)"/>
+                <path d="M 1019 328 L 1019 350" marker-end="url(#arrRed)"/>
+              </g>
+
+              <!-- NHÃN ĐỨT GÃY -->
+              <g font-family="Be Vietnam Pro, sans-serif" font-size="10.5" font-weight="600" fill="#e11d48">
+                <text x="307" y="71">nhắn nhóm Zalo</text>
+                <text x="487" y="139">gọi hỏi, Zalo</text>
+                <text x="667" y="207">chụp ảnh, chờ giấy</text>
+                <text x="847" y="275">chuyển phát giấy</text>
+                <text x="1010" y="343" text-anchor="end">tổng hợp tay</text>
+              </g>
+
+              <!-- CÁC KHỐI RỜI RẠC -->
+              <g class="sw-node" data-step="1" filter="url(#swPainShadow)">
+                <rect x="220" y="12" width="158" height="44" rx="10" fill="#ffffff" stroke="#fb923c" stroke-width="1.8"/>
+                <text x="299" y="31" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Giao việc qua Zalo</text>
+                <text x="299" y="46" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">10 đầu mối · nhiều nhóm</text>
+              </g>
+
+              <g class="sw-node" data-step="1" filter="url(#swPainShadow)">
+                <rect x="220" y="80" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="299" y="99" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Trôi tin nhắn giao việc</text>
+                <text x="299" y="114" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Thiếu hạn &amp; người làm</text>
+              </g>
+
+              <g class="sw-node" data-step="2" filter="url(#swPainShadow)">
+                <rect x="400" y="80" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="479" y="99" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Hồ sơ pháp lý rời rạc</text>
+                <text x="479" y="114" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">GĐ phải gọi Trưởng ban</text>
+              </g>
+
+              <g class="sw-node" data-step="2" filter="url(#swPainShadow)">
+                <rect x="400" y="148" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="479" y="167" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Báo cáo ảnh Zalo</text>
+                <text x="479" y="182" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Sổ tay, dễ thất lạc</text>
+              </g>
+
+              <g class="sw-node" data-step="3" filter="url(#swPainShadow)">
+                <rect x="580" y="148" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="659" y="167" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Đề xuất vật tư giấy</text>
+                <text x="659" y="182" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Hóa chất XLNT · tạm ứng</text>
+              </g>
+
+              <g class="sw-node" data-step="3" filter="url(#swPainShadow)">
+                <rect x="580" y="216" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="659" y="235" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Khó soi định mức chi</text>
+                <text x="659" y="250" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Đối chiếu Excel thủ công</text>
+              </g>
+
+              <g class="sw-node" data-step="3" filter="url(#swPainShadow)">
+                <rect x="760" y="216" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="839" y="235" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Tắc duyệt khi công tác</text>
+                <text x="839" y="250" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Chờ GĐ về VP ký giấy</text>
+              </g>
+
+              <g class="sw-node" data-step="4" filter="url(#swPainShadow)">
+                <rect x="760" y="284" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="839" y="303" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Gửi giấy 2 văn phòng</text>
+                <text x="839" y="318" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Dễ trễ công văn HN–BN</text>
+              </g>
+
+              <g class="sw-node" data-step="4" filter="url(#swPainShadow)">
+                <rect x="940" y="284" width="158" height="44" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+                <text x="1019" y="303" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Khó tra lịch sử bút phê</text>
+                <text x="1019" y="318" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#64748b">Lưu tủ hồ sơ, bản cứng</text>
+              </g>
+
+              <g class="sw-node" data-step="5" filter="url(#swPainShadow)">
+                <rect x="940" y="352" width="158" height="44" rx="10" fill="#fff1f2" stroke="#fda4af" stroke-width="1.6"/>
+                <text x="1019" y="371" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12.2" font-weight="700" fill="#0f172a">Tổng hợp tay Excel</text>
+                <text x="1019" y="386" text-anchor="middle" font-family="Be Vietnam Pro, sans-serif" font-size="10.2" font-weight="500" fill="#e11d48">Mù tiến độ · Thiếu KPI NS</text>
+              </g>
+
+              <!-- 5 ĐIỂM NÓNG ĐÁNH SỐ ĐỎ (1..5) -->
+              <g class="sw-badge" data-step="1">
+                <circle cx="386" cy="81" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+                <text x="386" y="85" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">1</text>
+              </g>
+              <g class="sw-badge" data-step="2">
+                <circle cx="566" cy="149" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+                <text x="566" y="153" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">2</text>
+              </g>
+              <g class="sw-badge" data-step="3">
+                <circle cx="746" cy="217" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+                <text x="746" y="221" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">3</text>
+              </g>
+              <g class="sw-badge" data-step="4">
+                <circle cx="926" cy="285" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+                <text x="926" y="289" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">4</text>
+              </g>
+              <g class="sw-badge" data-step="5">
+                <circle cx="1096" cy="353" r="11.5" fill="#e11d48" stroke="#ffffff" stroke-width="2"/>
+                <text x="1096" y="357" text-anchor="middle" font-family="Lexend, sans-serif" font-size="11" font-weight="700" fill="#ffffff">5</text>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <!-- 5 THẺ CHÚ GIẢI CHÂN TRANG (ĐỒNG BỘ THEO CHẾ ĐỘ AMIS / ZALO) -->
+        <div class="sw-foot rv on" data-sw-foot="amis">
+          <button type="button" class="sw-pill amis" data-step="1">
+            <i>1</i>
+            <span><b>AMIS Công việc:</b> Giao kế hoạch 9 dự án cha–con, rõ người phụ trách &amp; hạn chót.</span>
+          </button>
+          <button type="button" class="sw-pill qt" data-step="2">
+            <i>2</i>
+            <span><b>AMIS Quy trình:</b> Hiện trường lập đề nghị vật tư, tạm ứng đính kèm đủ 3 báo giá.</span>
+          </button>
+          <button type="button" class="sw-pill qt" data-step="3">
+            <i>3</i>
+            <span><b>Rẽ nhánh hạn mức:</b> Ban Tài chính thẩm định định mức → tự động trình đúng cấp duyệt.</span>
+          </button>
+          <button type="button" class="sw-pill ws" data-step="4">
+            <i>4</i>
+            <span><b>AMIS WeSign:</b> Giám đốc ký số 1 chạm trên Mobile dù đi công tác, liên thông 2 VP.</span>
+          </button>
+          <button type="button" class="sw-pill amis" data-step="5">
+            <i>5</i>
+            <span><b>Dashboard Realtime:</b> Tự động tổng hợp tiến độ 9 dự án &amp; KPI 60–65 NS, bỏ Excel tay.</span>
+          </button>
+        </div>
+
+        <div class="sw-foot rv" data-sw-foot="pain">
+          <button type="button" class="sw-pill pain" data-step="1">
+            <i>1</i>
+            <span>Giao việc trôi trong hàng chục nhóm Zalo, không rõ ai chịu trách nhiệm chính &amp; hạn chót.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="2">
+            <i>2</i>
+            <span>Đi công tác bị "mù" tiến độ CCN Tăng Tiến, NOXH Nội Hoàng — phải gọi hỏi từng Trưởng ban.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="3">
+            <i>3</i>
+            <span>Tắc duyệt tạm ứng, mua hóa chất Trạm XLNT do chờ bản giấy &amp; khó kiểm soát định mức.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="4">
+            <i>4</i>
+            <span>Công văn &amp; hợp đồng luân chuyển giấy giữa VP Hà Nội ↔ Bắc Ninh dễ trễ, khó tra bút phê.</span>
+          </button>
+          <button type="button" class="sw-pill pain" data-step="5">
+            <i>5</i>
+            <span>Tổng hợp báo cáo tuần bằng Excel thủ công; cuối tháng thiếu dữ liệu KPI từng nhân sự.</span>
+          </button>
         </div>
       </div>
     </section>
 
     <!-- 09 · KIẾN TRÚC 1 TRỤC DỮ LIỆU (2 GIAI ĐOẠN) -->
-    <section id="kien-truc" class="board light" data-ch="c4">
+    <section id="kien-truc" class="board white" data-ch="c4">
       <div class="wrap">
         <p class="eyebrow rv"><span class="eb-n">09</span><span>Phần 03 · Giải pháp Dữ liệu</span><span class="eb-sep">›</span><span>Kiến trúc tổng thể</span></p>
         <h2 class="rv">Một trục dữ liệu hợp nhất — <span class="g">Triển khai cuốn chiếu 2 giai đoạn</span></h2>

@@ -139,4 +139,67 @@
       if (e.key === 'Escape' && popup.classList.contains('open')) closePop();
     });
   }
+
+  /* 5. SƠ ĐỒ VẬN HÀNH LIÊN PHÒNG BAN (#hien-tai) — Chuyển AMIS ↔ Zalo & soi điểm chạm ①–⑤ */
+  const swSec = document.getElementById('hien-tai');
+  if (swSec) {
+    const swTabs = Array.from(swSec.querySelectorAll('.sw-tab'));
+    const swPanes = Array.from(swSec.querySelectorAll('.sw-pane'));
+    const swFoots = Array.from(swSec.querySelectorAll('.sw-foot'));
+    const swBoard = swSec.querySelector('.sw-board');
+    const swTitle = swSec.querySelector('.sw-title');
+    const swLegend = swSec.querySelector('.sw-legend-bar');
+    let lockedStep = null;
+
+    function clearHighlight() {
+      if (!swBoard) return;
+      swBoard.classList.remove('has-hi');
+      swSec.querySelectorAll('.hi').forEach(el => el.classList.remove('hi'));
+    }
+
+    function applyHighlight(step) {
+      if (!swBoard || !step) { clearHighlight(); return; }
+      swBoard.classList.add('has-hi');
+      swSec.querySelectorAll('.sw-node, .sw-badge, .sw-pill').forEach(el => {
+        el.classList.toggle('hi', el.dataset.step === step);
+      });
+    }
+
+    function setSwMode(mode) {
+      lockedStep = null;
+      clearHighlight();
+      swTabs.forEach(btn => {
+        const on = btn.dataset.swMode === mode;
+        btn.classList.toggle('on', on);
+        btn.setAttribute('aria-selected', String(on));
+      });
+      swPanes.forEach(p => p.classList.toggle('on', p.dataset.swPane === mode));
+      swFoots.forEach(f => f.classList.toggle('on', f.dataset.swFoot === mode));
+      if (swBoard) swBoard.dataset.swActive = mode;
+      if (swLegend) swLegend.classList.toggle('is-pain', mode === 'pain');
+      if (swTitle) {
+        const html = mode === 'pain' ? swTitle.dataset.titlePain : swTitle.dataset.titleAmis;
+        if (html) swTitle.innerHTML = html;
+      }
+    }
+
+    swTabs.forEach(btn => btn.addEventListener('click', () => setSwMode(btn.dataset.swMode)));
+
+    swSec.querySelectorAll('.sw-pill, .sw-node, .sw-badge').forEach(el => {
+      const step = el.dataset.step;
+      if (!step) return;
+      el.addEventListener('mouseenter', () => { if (!lockedStep) applyHighlight(step); });
+      el.addEventListener('mouseleave', () => { if (!lockedStep) clearHighlight(); });
+      el.addEventListener('click', () => {
+        if (lockedStep === step) {
+          lockedStep = null;
+          clearHighlight();
+        } else {
+          lockedStep = step;
+          applyHighlight(step);
+        }
+      });
+    });
+  }
 })();
+

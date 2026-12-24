@@ -52,37 +52,213 @@
   color: var(--misa-blue);
 }
 
-/* ---------- TRANG 08: 05 NÚT THẮT ZALO (DARK CONTRAST) ---------- */
-.pain-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
+/* ---------- TRANG 08: SƠ ĐỒ VẬN HÀNH LIÊN PHÒNG BAN (SWIMLANE — AMIS VS. ZALO) ---------- */
+#hien-tai.board {
+  padding-top: calc(var(--top) + 18px);
+  padding-bottom: 72px;
 }
-.pain-card {
-  background: var(--bg-dark-card);
-  border: 1px solid rgba(248, 113, 113, 0.25);
-  border-radius: 14px;
-  padding: 20px;
+.sw-head {
   display: flex;
-  flex-direction: column;
-  gap: 8px;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
 }
-.pain-card.goal {
-  background: linear-gradient(145deg, rgba(0, 102, 204, 0.28), rgba(16, 33, 68, 0.85));
-  border-color: rgba(108, 192, 255, 0.5);
+.sw-head .eyebrow { margin-bottom: 6px; }
+.sw-title {
+  margin: 0 !important;
+  font-size: clamp(20px, 2.25vw, 30px) !important;
+  line-height: 1.2 !important;
+  letter-spacing: -0.02em;
 }
-.pain-tag {
-  display: inline-block;
-  width: fit-content;
-  font: 700 11px var(--f-head);
-  padding: 3px 9px;
+.sw-hl-amis {
+  background: var(--grad-blue);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.sw-hl-pain { color: #e11d48; }
+
+.sw-switch {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px;
   border-radius: 999px;
-  background: rgba(239, 68, 68, 0.16);
-  color: #fca5a5;
+  background: #e2e8f0;
+  border: 1px solid #cbd5e1;
+  gap: 4px;
+  flex: none;
 }
-.pain-card.goal .pain-tag { background: rgba(56, 189, 248, 0.2); color: var(--sky); }
-.pain-card h3 { font: 700 16.5px var(--f-head); margin: 0; color: #fff; }
-.pain-card p { margin: 0; font-size: 13.5px; color: var(--ink-dark-2); line-height: 1.55; }
+.sw-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 0;
+  background: transparent;
+  color: #475569;
+  font: 700 12.5px var(--f-head);
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+  white-space: nowrap;
+}
+.sw-tab.on {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.1);
+}
+.sw-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+.sw-dot.amis { background: #0066cc; box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.18); }
+.sw-dot.pain { background: #e11d48; box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.16); }
+
+.sw-legend-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+  padding: 7px 13px;
+  border-radius: 11px;
+  background: #ffffff;
+  border: 1px solid var(--line-light);
+}
+.sw-legend-bar.is-pain { display: none; }
+.sw-apps { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.sw-app {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font: 500 11.5px var(--f-body);
+  color: var(--ink-light-2);
+}
+.sw-app b { font-weight: 700; color: var(--ink-light); }
+.sw-app i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+  flex: none;
+}
+.sw-app.cv i { background: #0066cc; }
+.sw-app.qt i { background: #6366f1; }
+.sw-app.ws i { background: #0f9d58; }
+.sw-hint {
+  font: 600 11px var(--f-head);
+  color: var(--ink-light-3);
+}
+
+/* Khung Swimlane trắng bo góc giống slide mẫu */
+.sw-board {
+  background: #ffffff;
+  border: 1px solid var(--line-light);
+  border-radius: 16px;
+  box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06);
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+.sw-pane { display: none; }
+.sw-pane.on { display: block; animation: swFade 0.28s var(--ease); }
+@keyframes swFade {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.sw-svg {
+  display: block;
+  width: 100%;
+  min-width: 920px;
+  height: auto;
+}
+.sw-node, .sw-badge {
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+  cursor: pointer;
+}
+.sw-board.has-hi .sw-node,
+.sw-board.has-hi .sw-badge { opacity: 0.34; }
+.sw-board.has-hi .sw-node.hi,
+.sw-board.has-hi .sw-badge.hi {
+  opacity: 1;
+  transform: scale(1.03);
+}
+
+/* 5 thẻ chú giải chân trang giống 5 thẻ số đỏ/xanh ở đáy ảnh mẫu */
+.sw-foot {
+  display: none;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 9px;
+  margin-top: 10px;
+}
+.sw-foot.on { display: grid; }
+.sw-pill {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  text-align: left;
+  padding: 9px 10px;
+  border-radius: 11px;
+  background: #ffffff;
+  border: 1px solid var(--line-light);
+  cursor: pointer;
+  transition: transform 0.2s var(--ease), border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.sw-pill:hover, .sw-pill.hi {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.07);
+}
+.sw-pill.amis { border-color: #bfdbfe; }
+.sw-pill.amis:hover, .sw-pill.amis.hi { border-color: #0066cc; background: #f0f7ff; }
+.sw-pill.qt { border-color: #c7d2fe; }
+.sw-pill.qt:hover, .sw-pill.qt.hi { border-color: #6366f1; background: #f5f3ff; }
+.sw-pill.ws { border-color: #bbf7d0; }
+.sw-pill.ws:hover, .sw-pill.ws.hi { border-color: #0f9d58; background: #ecfdf5; }
+.sw-pill.pain { border-color: #fecdd3; }
+.sw-pill.pain:hover, .sw-pill.pain.hi { border-color: #e11d48; background: #fff1f2; }
+
+.sw-pill i {
+  flex: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 700 11px var(--f-head);
+  font-style: normal;
+  color: #ffffff;
+  margin-top: 1px;
+}
+.sw-pill.amis i { background: #0066cc; }
+.sw-pill.qt i { background: #6366f1; }
+.sw-pill.ws i { background: #0f9d58; }
+.sw-pill.pain i { background: #e11d48; }
+.sw-pill span {
+  font: 500 11.5px/1.4 var(--f-body);
+  color: var(--ink-light-2);
+}
+.sw-pill b { font-weight: 700; color: var(--ink-light); }
+
+@media (max-width: 1020px) {
+  .sw-foot.on { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .sw-foot.on {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 6px;
+  }
+  .sw-pill { flex: 0 0 82%; scroll-snap-align: start; }
+  .sw-hint { display: none; }
+}
+
 
 /* ---------- TRANG 09: KIẾN TRÚC 1 TRỤC 2 GIAI ĐOẠN ---------- */
 .arch-grid {
